@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Build cctv.m3u with TWO groups: 央视 (CCTV channels) and 河北 (Hebei official channels).
+"""Build cctv.m3u with THREE groups: 央视 (CCTV), 地方卫视 (provincial satellite), 河北 (Hebei official).
 
 Output: cctv.m3u at repository root. Independent from hebei.m3u (that file is NOT modified).
 
@@ -46,6 +46,42 @@ OFFICIAL = {
 }
 
 LABEL = {"qing": "每小时测活", "zbds": "6小时扫描", "guovin": "每日更新", "zhi35": "每日更新2"}
+
+# ---- 地方卫视：同一批清单里的省级卫视（name 以“卫视”结尾且属于省级/地方台） ----
+WEISHI_SOURCES = [
+    ("qing", "https://cdn.jsdelivr.net/gh/Qingyxiong/live-sources@main/live.m3u"),
+    ("zbds", "https://live.zbds.top/tv/iptv4.m3u"),
+    ("guovin", "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"),
+    ("zhi35", "https://live.zhi35.com/iptv.m3u"),
+]
+PROVINCES = [
+    "北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江",
+    "上海", "东方", "江苏", "浙江", "安徽", "福建", "江西", "山东",
+    "河南", "湖北", "湖南", "广东", "广西", "海南", "重庆", "四川",
+    "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆",
+    "深圳", "厦门", "三沙", "延边", "兵团", "农林", "大湾区", "海峡",
+    "东南", "康巴", "安多",
+]
+EXTRA_WEISHI = {
+    "海南卫视": ["http://61.138.99.166:10080/hls/99/index.m3u8"],
+    "海峡卫视": ["http://r.jdshipin.com/WtYt3"],
+}
+
+
+def is_prov_wei(name):
+    n = name.strip()
+    if not n.endswith("卫视"):
+        return False
+    base = n[:-2]
+    return any(base == p or base.startswith(p) for p in PROVINCES)
+
+
+def weishi_sort_key(n):
+    base = n[:-2]
+    for i, p in enumerate(PROVINCES):
+        if base == p or base.startswith(p):
+            return (0, i, n)
+    return (1, 99, n)
 
 # ---- 河北官方 7 台（与 hebei.m3u 同一签名方案，纯本地计算，不联网调接口） ----
 LIVE_KEY = "g35ckd0e3wkl"
@@ -179,18 +215,78 @@ def build_hebei_group():
     return rows
 
 
+def build_weishi_group():
+    """返回 [(显示名, 分组, 地址), ...] —— 地方卫视组（每频道最多 2 条线路）"""
+    ch = defaultdict(list)
+    for name, url in WEISHI_SOURCES:
+        try:
+            txt = get(url)
+        except Exception as e:
+            print("source fail", name, repr(e)[:120])
+            continue
+        cnt = 0
+        for nm, u in parse(txt):
+            if not is_prov_wei(nm):
+                continue
+            if u in [x[1] for x in ch[nm]]:
+                continue
+            ch[nm].append((name, u))
+            cnt += 1
+        print("source", name, "weishi entries:", cnt)
+
+    if not ch:
+        return []
+
+    for n, us in EXTRA_WEISHI.items():
+        for u in us:
+            if u not in [x[1] for x in ch.get(n, [])]:
+                ch[n].append(("extra", u))
+
+    jobs = [(n, u) for n, vs in ch.items() for _, u in vs]
+
+    def probe(item):
+        n, u = item
+        try:
+            r = subprocess.run(
+                ["curl", "-sL", "--max-time", "8", "--connect-timeout", "5",
+                 "-A", "Mozilla/5.0", "-o", "-", "-w", "\n@@%{http_code}", enc_url(u)],
+                capture_output=True, timeout=14,
+            )
+            out = r.stdout.decode("utf-8", "replace")
+            body, _, code = out.rpartition("@@")
+            return (n, u, code.strip() == "200" and "#EXTM3U" in body)
+        except Exception:
+            return (n, u, False)
+
+    alive = defaultdict(list)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
+        for n, u, ok in ex.map(probe, jobs):
+            if ok and u not in [x[1] for x in alive[n]]:
+                alive[n].append(("probe", u))
+    print("weishi probe:", sum(len(v) for v in alive.values()), "alive of", len(jobs))
+    if len(alive) >= 8:
+        ch = alive
+
+    rows = []
+    for n in sorted(ch, key=weishi_sort_key):
+        for _, u in ch[n][:2]:
+            rows.append((n, "地方卫视", u))
+    return rows
+
+
 def main():
     cctv_rows = build_cctv_group()
+    weishi_rows = build_weishi_group()
     hebei_rows = build_hebei_group()
 
     out = ["#EXTM3U"]
-    for name, group, url in cctv_rows + hebei_rows:
+    for name, group, url in cctv_rows + weishi_rows + hebei_rows:
         out.append(f'#EXTINF:-1 group-title="{group}",{name}')
         out.append(url)
 
     with open("cctv.m3u", "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(out) + "\n")
-    print("wrote cctv.m3u: 央视", len(cctv_rows), "条, 河北", len(hebei_rows), "条")
+    print("wrote cctv.m3u: 央视", len(cctv_rows), "条, 地方卫视", len(weishi_rows), "条, 河北", len(hebei_rows), "条")
 
 
 if __name__ == "__main__":
