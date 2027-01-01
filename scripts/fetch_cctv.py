@@ -65,7 +65,7 @@ PROVINCES = [
 EXTRA_WEISHI = {
     "海南卫视": ["http://61.138.99.166:10080/hls/99/index.m3u8"],
     "海峡卫视": ["http://r.jdshipin.com/WtYt3"],
-    "三沙卫视": ["http://107.150.60.122/live/ssws.m3u8", "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws"],
+    "三沙卫视": ["http://120.76.248.139/live/bfgd/4200000473.m3u8", "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws"],
     "天津卫视": ["http://107.150.60.122/live/tjwshd.m3u8", "http://38.75.136.137:98/gslb/dsdqbv/tjwshd.m3u8?auth=test20251009"],
 }
 
@@ -306,9 +306,15 @@ def build_weishi_group():
     if len(alive) >= 8:
         ch = alive
 
+    # 每个频道内：把带 HD/1080p/4K 标识的线路排到最前面（其余保持原顺序）
+    def is_hd(u):
+        return bool(re.search(r"hd|1080|2160|4k", u, re.I))
+
     rows = []
     for n in sorted(ch, key=weishi_sort_key):
-        for _, u in ch[n][:2]:
+        urls = [u for _, u in ch[n]]
+        urls.sort(key=lambda u: 0 if is_hd(u) else 1)
+        for u in urls[:2]:
             rows.append((n, "地方卫视", u))
     return rows
 
