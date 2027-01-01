@@ -11,8 +11,10 @@ reachable from GitHub Actions runners.
 河北 group: the 7 official Hebei channels from tv.pull.hebtv.com, signed offline with a
 ~3 year valid timestamp (same scheme as hebei.m3u, no API call needed).
 """
+import concurrent.futures
 import hashlib
 import re
+import subprocess
 import sys
 import time
 import urllib.parse
@@ -20,6 +22,16 @@ import urllib.request
 from collections import defaultdict
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+
+
+def enc_url(u):
+    p = urllib.parse.urlsplit(u)
+    return urllib.parse.urlunsplit((
+        p.scheme, p.netloc,
+        urllib.parse.quote(p.path, safe="/%:@&=+$,;!*'()~-._"),
+        urllib.parse.quote(p.query, safe="=&%:@+,;/?:$!*'()-._~"),
+        p.fragment,
+    ))
 
 SOURCES = [
     ("qing", "https://cdn.jsdelivr.net/gh/Qingyxiong/live-sources@main/cctv.m3u"),
@@ -113,13 +125,47 @@ def build_cctv_group():
         print("no cctv channels")
         sys.exit(1)
 
+    # 只保留实际能拉通的线路（当场检测），保证频道下的每条线路都可以播放
+    checked = defaultdict(list)
+
+    def probe(item):
+        c, u = item
+        try:
+            r = subprocess.run(
+                ["curl", "-sL", "--max-time", "8", "--connect-timeout", "5",
+                 "-A", "Mozilla/5.0", "-o", "-", "-w", "\\n@@%{http_code}", enc_url(u)],
+                capture_output=True, timeout=14,
+            )
+            out = r.stdout.decode("utf-8", "replace")
+            body, _, code = out.rpartition("@@")
+            return (c, u, code.strip() == "200" and "#EXTM3U" in body)
+        except Exception:
+            return (c, u, False)
+
+    jobs = [(c, u) for c, vs in ch.items() for _, u in vs]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
+        for c, u, ok in ex.map(probe, jobs):
+            if ok and u not in [x[1] for x in checked[c]]:
+                # 保留来源标记（若来自 OFFICIAL 走单独分支）
+                checked[c].append(("probe", u))
+    alive = sum(len(v) for v in checked.values())
+    print("probe:", alive, "alive of", len(jobs), "entries")
+    if len(checked) >= 8:
+        ch = checked
+
+    if not ch:
+        print("no cctv channels")
+        sys.exit(1)
+
     rows = []
     for c in sorted(ch, key=channel_key):
         lines = ch[c][:3]
         if c in OFFICIAL:
             lines = [("央视网", OFFICIAL[c])] + [x for x in lines if x[1] != OFFICIAL[c]][:2]
+        # 同一个频道只写一次名字：多条线路都挂在同名频道下，播放器（MyTV）会自动合并为
+        # 该频道的多条“线路”，遥控左右键即可切换。
         for src, u in lines:
-            rows.append((f"{c} [{LABEL.get(src, src)}]", "央视", u))
+            rows.append((c, "央视", u))
     return rows
 
 
