@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 group-title="河北",河北卫视
+https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1798817472&k=ec5a95a8c8d2c4f6d223eeb4f92ebeee
+#EXTINF:-1 group-title="河北",河北经济生活
+https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1798817472&k=1e5b4befd7f9cbaf134e564a920206cf
+#EXTINF:-1 group-title="河北",河北都市
+https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1798817472&k=b61d62342b748e652d640e69c49daf4c
+#EXTINF:-1 group-title="河北",河北文旅体育
+https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1798817472&k=764d1a8d4b1638af0cc318682deedcb9
+#EXTINF:-1 group-title="河北",河北少儿科教
+https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1798817472&k=92dd9415c6441205c0b0bc5f25afb17f
+#EXTINF:-1 group-title="河北",河北三农（原农民频道）
+https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1798817472&k=06f28d66946c5a7b7b80f17b4993dc17
+#EXTINF:-1 group-title="河北",河北三佳购物
+https://tv.pull.hebtv.com/zhibo/sanjiagouwu.m3u8?t=1798817472&k=70ef27774e63623c851cf97ded8d5b0a
