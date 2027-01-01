@@ -2,7 +2,7 @@ name: Update Hebei Live Playlist
 
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "0 4 * * *"
   workflow_dispatch:
 
 permissions:
@@ -14,12 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Show runner network info
-        run: |
-          python3 -V
-          curl -sS -m 15 -o /dev/null -w "api.cmc.hebrts.cn -> %{http_code} %{time_total}s\n" "https://api.cmc.hebrts.cn/cmsback/api/com/article/getArticleList?catalogId=32557&siteId=1" || echo "api unreachable"
-
-      - name: Fetch Hebei channels
+      - name: Build hebei.m3u (long-valid signatures)
         run: python3 scripts/fetch_hebei.py
 
       - name: Commit hebei.m3u
