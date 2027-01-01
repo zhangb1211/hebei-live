@@ -80,6 +80,6 @@ def main():
     with open("hebei.m3u", "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(out) + "\n")
     print("wrote hebei.m3u, channels:", (len(out) - 1) // 2)
-
 if __name__ == "__&#8203;main__":
     main()
+
