@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Build cctv.m3u with THREE groups: 央视 (CCTV), 地方卫视 (provincial satellite), 河北 (Hebei official).
+"""Build cctv.m3u with FOUR groups: 央视 (CCTV), 地方卫视 (provincial satellite), 河北地方台 (Hebei city/county), 河北 (Hebei official).
 
 Output: cctv.m3u at repository root. Independent from hebei.m3u (that file is NOT modified).
 
@@ -65,6 +65,8 @@ PROVINCES = [
 EXTRA_WEISHI = {
     "海南卫视": ["http://61.138.99.166:10080/hls/99/index.m3u8"],
     "海峡卫视": ["http://r.jdshipin.com/WtYt3"],
+    "三沙卫视": ["http://107.150.60.122/live/ssws.m3u8", "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws"],
+    "天津卫视": ["http://107.150.60.122/live/tjwshd.m3u8", "http://38.75.136.137:98/gslb/dsdqbv/tjwshd.m3u8?auth=test20251009"],
 }
 
 
@@ -96,6 +98,43 @@ HEBEI_CHANNELS = [
     ("河北三佳购物", "/zhibo/sanjiagouwu.m3u8"),
 ]
 HEBEI_LIFETIME = 86400 * 1095  # ~3 年
+
+# ---- 河北地方台：各地市台 + 县级台（带地市注释便于核对，顺序为城市/县） ----
+# 说明：这些多为河北冀云 CDN（hebyun.com.cn）的公开融媒流，2027-01 实测可用；
+# 城市台（石家庄/保定/承德/沧州等）原来的公开线路已普遍 404，暂无可用源。
+HEBEI_LOCAL = [
+    # 邢台市
+    ("邢台综合",   "http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8"),
+    ("邢台生活",   "http://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8"),
+    ("南宫",       "http://jwcdnqx.hebyun.com.cn/live/ngtv1/1500k/tzwj_video.m3u8"),
+    # 衡水市（含冀州）
+    ("枣强综合",   "http://hbzqdb.chinashadt.com:1937/live/zqzh.stream_360p/playlist.m3u8"),
+    # 邯郸市
+    ("邯郸新闻",   "http://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8"),
+    ("邯郸公共",   "http://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8"),
+    ("邯郸科技",   "http://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8"),
+    ("涉县新闻",   "http://jwcdnqx.hebyun.com.cn/live/SXTV1/1500k/tzwj_video.m3u8"),
+    # 张家口市
+    ("张家口新闻", "https://nlive.zjkgdcs.com:8572/live/xwzhpd.m3u8"),
+    # 承德市
+    ("丰宁综合",   "http://jwcdnqx.hebyun.com.cn/live/fengningzonghe/1500k/tzwj_video.m3u8"),
+    ("平泉综合",   "http://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8"),
+    ("平泉影视",   "http://jwcdnqx.hebyun.com.cn/live/pqys/1500k/tzwj_video.m3u8"),
+    ("兴隆综合",   "http://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8"),
+    ("双滦新闻",   "http://jwcdnqx.hebyun.com.cn/live/slxw/1500k/tzwj_video.m3u8"),
+    # 沧州市
+    ("任丘新闻",   "http://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8"),
+    ("青县新闻",   "http://jwcdnqx.hebyun.com.cn/live/qxtvlive1/1500k/tzwj_video.m3u8"),
+    # 唐山市
+    ("迁西综合",   "http://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8"),
+    # 保定市
+    ("徐水",       "http://jwcdnqx.hebyun.com.cn/live/jiyunxushui123/1500k/tzwj_video.m3u8"),
+    ("清苑新闻",   "http://jwcdnqx.hebyun.com.cn/live/qyxwpd/1500k/tzwj_video.m3u8"),
+    ("涞源综合",   "http://jwcdnqx.hebyun.com.cn/live/jiyunlaiyuan/1500k/tzwj_video.m3u8"),
+    # 秦皇岛市
+    ("昌黎综合",   "http://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8"),
+    # 石家庄市（县级线索，暂缺可用线路）
+]
 
 
 def get(url, timeout=25):
@@ -274,19 +313,45 @@ def build_weishi_group():
     return rows
 
 
+def build_hebei_local_group():
+    """返回 [(显示名, 分组, 地址), ...] —— 河北地方台组（地市/县级台，当场测活保留可用线路）"""
+    def probe(item):
+        n, u = item
+        try:
+            r = subprocess.run(
+                ["curl", "-sL", "--max-time", "8", "--connect-timeout", "5",
+                 "-A", "Mozilla/5.0", "-o", "-", "-w", "\\n@@%{http_code}", enc_url(u)],
+                capture_output=True, timeout=14,
+            )
+            out = r.stdout.decode("utf-8", "replace")
+            body, _, code = out.rpartition("@@")
+            return (n, u, code.strip() == "200" and "#EXTM3U" in body)
+        except Exception:
+            return (n, u, False)
+
+    alive = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
+        for n, u, ok in ex.map(probe, HEBEI_LOCAL):
+            if ok:
+                alive.append((n, "河北地方台", u))
+    print("hebei local:", len(alive), "alive of", len(HEBEI_LOCAL))
+    return alive
+
+
 def main():
     cctv_rows = build_cctv_group()
     weishi_rows = build_weishi_group()
+    local_rows = build_hebei_local_group()
     hebei_rows = build_hebei_group()
 
     out = ["#EXTM3U"]
-    for name, group, url in cctv_rows + weishi_rows + hebei_rows:
+    for name, group, url in cctv_rows + weishi_rows + local_rows + hebei_rows:
         out.append(f'#EXTINF:-1 group-title="{group}",{name}')
         out.append(url)
 
     with open("cctv.m3u", "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(out) + "\n")
-    print("wrote cctv.m3u: 央视", len(cctv_rows), "条, 地方卫视", len(weishi_rows), "条, 河北", len(hebei_rows), "条")
+    print("wrote cctv.m3u: 央视", len(cctv_rows), "条, 地方卫视", len(weishi_rows), "条, 河北地方台", len(local_rows), "条, 河北", len(hebei_rows), "条")
 
 
 if __name__ == "__main__":
