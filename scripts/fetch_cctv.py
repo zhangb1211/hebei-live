@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Build cctv.m3u with FOUR groups: 央视 (CCTV), 地方卫视 (provincial satellite), 河北地方台 (Hebei city/county), 河北 (Hebei official).
+"""Build cctv.m3u with FOUR groups (in order): 央视频道 (CCTV), 地方卫视 (provincial satellite), 河北频道 (Hebei official 7), 河北地方台 (Hebei city/county).
 
 Output: cctv.m3u at repository root. Independent from hebei.m3u (that file is NOT modified).
 
@@ -240,7 +240,7 @@ def build_cctv_group():
         # 同一个频道只写一次名字：多条线路都挂在同名频道下，播放器（MyTV）会自动合并为
         # 该频道的多条“线路”，遥控左右键即可切换。
         for src, u in lines:
-            rows.append((c, "央视", u))
+            rows.append((c, "央视频道", u))
     return rows
 
 
@@ -250,7 +250,7 @@ def build_hebei_group():
     rows = []
     for disp, uri in HEBEI_CHANNELS:
         k = hashlib.md5((uri + LIVE_KEY + str(t)).encode()).hexdigest()
-        rows.append((disp, "河北", f"{HEAD}{uri}?t={t}&k={k}"))
+        rows.append((disp, "河北频道", f"{HEAD}{uri}?t={t}&k={k}"))
     return rows
 
 
@@ -345,13 +345,13 @@ def main():
     hebei_rows = build_hebei_group()
 
     out = ["#EXTM3U"]
-    for name, group, url in cctv_rows + weishi_rows + local_rows + hebei_rows:
+    for name, group, url in cctv_rows + weishi_rows + hebei_rows + local_rows:
         out.append(f'#EXTINF:-1 group-title="{group}",{name}')
         out.append(url)
 
     with open("cctv.m3u", "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(out) + "\n")
-    print("wrote cctv.m3u: 央视", len(cctv_rows), "条, 地方卫视", len(weishi_rows), "条, 河北地方台", len(local_rows), "条, 河北", len(hebei_rows), "条")
+    print("wrote cctv.m3u: 央视频道", len(cctv_rows), "条, 地方卫视", len(weishi_rows), "条, 河北频道", len(hebei_rows), "条, 河北地方台", len(local_rows), "条")
 
 
 if __name__ == "__main__":
