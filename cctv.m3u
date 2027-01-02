@@ -20,9 +20,9 @@ http://173.208.212.130:8181/720p/cctv3.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-3
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0003_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-3
-http://39.165.39.49:19901/tsfile/live/1003_1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-3
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
+#EXTINF:-1 group-title="央视频道",CCTV-3
+http://107.150.60.122/live/cctv3hd.m3u8
 #EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-4
 http://173.208.212.130:8181/720p/cctv4.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-4
@@ -56,9 +56,9 @@ http://173.208.212.130:8181/720p/cctv7.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-7
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0007_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-7
-http://39.165.39.49:19901/tsfile/live/1007_1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-7
 http://74.91.26.218:82/live/cctv7hd.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV-7
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
 #EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-8
 http://173.208.212.130:8181/720p/cctv8.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-8
@@ -66,7 +66,7 @@ http://107.150.60.122/live/cctv8hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-8
 http://39.165.39.49:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-8
-http://gaoyitv.6600.org:9901/tsfile/live/faacts/0008_1.m3u8
+http://192.151.150.154/live/cctv8k.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-9
 http://39.165.39.49:85/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-9
@@ -89,6 +89,8 @@ http://107.150.60.122/live/cctv11hd.m3u8
 http://39.165.39.49:85/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-11
 http://120.198.95.220:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-12
+http://173.208.212.130:8181/720p/cctv12.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-12
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0012_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-12
@@ -292,7 +294,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
 #EXTINF:-1 group-title="地方卫视",西藏卫视
 https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 #EXTINF:-1 group-title="地方卫视",西藏卫视
-http://107.150.60.122/live/xzws.m3u8
+http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方卫视",陕西卫视
 http://192.151.150.154/live/snwshd.m3u8
 #EXTINF:-1 group-title="地方卫视",陕西卫视
@@ -350,19 +352,19 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
 #EXTINF:-1 group-title="地方卫视",东南卫视
 http://107.150.60.122/live/dnwshd.m3u8
 #EXTINF:-1 group-title="河北频道",河北卫视
-https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893501218&k=d369382bf015f59f24fca8c8f460cf3f
+https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893504372&k=4c591827541f40cc9b6486a2e873b5fc
 #EXTINF:-1 group-title="河北频道",河北经济生活
-https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1893501218&k=e7885a638b9fcac8d780f7b0e3537bcc
+https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1893504372&k=1165cf81f97d7571eac584ae2139e430
 #EXTINF:-1 group-title="河北频道",河北都市
-https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1893501218&k=c666cd62492e98c04e963f8b570b06da
+https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1893504372&k=35e9329ad15cdc5781d6f40cb4fded73
 #EXTINF:-1 group-title="河北频道",河北文旅体育
-https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1893501218&k=8208feed9469a7017f8345714c99cf02
+https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1893504372&k=97ec2bcccc408f135ae3e43ac636d906
 #EXTINF:-1 group-title="河北频道",河北少儿科教
-https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893501218&k=e4dc69b016421ff49db634caa47a5d69
+https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893504372&k=14231f7b290647de70206013f3c7c83a
 #EXTINF:-1 group-title="河北频道",河北三农（原农民频道）
-https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893501218&k=9c7e723501d2202077e8624fa089dfcd
+https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893504372&k=a41e0f49fe3463648fdd55c64a5cb78b
 #EXTINF:-1 group-title="河北频道",河北三佳购物
-https://tv.pull.hebtv.com/zhibo/sanjiagouwu.m3u8?t=1893501218&k=c08662b05c87b1f885bd9cde993f1044
+https://tv.pull.hebtv.com/zhibo/sanjiagouwu.m3u8?t=1893504372&k=6e5056bcf6cab5ebbd6dbacbe1467433
 #EXTINF:-1 group-title="河北地方台",邢台综合
 http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="河北地方台",邢台生活
