@@ -1,0 +1,139 @@
+#EXTM3U x-tvg-url="" name="体育直播" updated="2027-01-02 12:11"
+#EXTINF:-1 group-title="体育直播",NBA 爵士vs凯尔特人 01-02 10:30
+https://demo-1.qdpengsen.com/live/10022600491.m3u8?hwSecret=ec853ee66bcb28d3d08d7d7bced8594e9c68f4a98525b27761952836a586d354&hwTime=6b3878b5
+#EXTINF:-1 group-title="体育直播",NBA 爵士vs凯尔特人 01-02 10:30
+https://demo-1.qdpengsen.com/live/00588663.m3u8?hwSecret=692dd6520ce25d11971093f00b41b685cf3ec1338dd98f891be9fad77303ea71&hwTime=6b3878b4
+#EXTINF:-1 group-title="体育直播",NBA 爵士vs凯尔特人 01-02 10:30
+https://demo-1.qdpengsen.com/live/10022600491.m3u8?hwSecret=efdac996a5fb9cee92ac75732691133e601562f831eed3fb786fbb706273181f&hwTime=6b3878ad
+#EXTINF:-1 group-title="体育直播",澳女篮 塔斯马尼亚珍宝女篮vs珀斯山猫女篮 01-02 12:00
+https://v.amemfh.com/live/100437.m3u8?txSecret=34cf1af8a404b4158c3082b4e2274406&txTime=6B387F94&sign=7b90fbbc38ecac1f
+#EXTINF:-1 group-title="体育直播",澳超 惠灵顿凤凰vs纽卡斯尔喷气机 01-02 12:00
+https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4590433_gqzm.m3u8?auth_key=1798866227-0-0-2fea51fef440a3bcf42f62536720d40f&token=d995f046c49e443b&device=4&platform=rrty
+#EXTINF:-1 group-title="体育直播",澳超 惠灵顿凤凰vs纽卡斯尔喷气机 01-02 12:00
+https://play3.ubiutpp.com/live/1178908571_2243007967.m3u8?txSecret=7f0c276bf44194b6b7bec52af0dce62e&txTime=6B38853D&t=1798862637326
+#EXTINF:-1 group-title="体育直播",预告 13:00 韩篮甲 高阳索诺天枪vs釜山宙斯盾
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/43515177.m3u8?token=007eJxTYPDY9vfjesGdnllzQqqT+x1kuKq23qvJiPD+XzX9akDUfHsFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDKSUW2Q2BjAz/Ciw+MDIwMrAAMYjPBCaZwSQLmORgMDE2NTQ1NDfnZDC1NDc3MzA2MwcAZaMkNw==&userUid=597760367&lts=1798861972796&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 13:00 韩篮甲 高阳索诺天枪vs釜山宙斯盾
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/45498481.m3u8?token=007eJxTYFimt/3HvUNcoTNut3CE7eb9xO5aK1NX/YGrUv76g+AXB40UGJKNkxLNTUzMzSxMzU0Mjc0szC3Nkswt04yTLQwsU5MMJpdYZDcEMjJcEc1lZWRgZGABYhCfCUwyg0kWMMnBYGJqYmlhYmHIyWBqaW5uZmBsaggAJsojCA==&userUid=597760351&lts=1798861971559&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 13:00 韩篮甲 大邱石油公社飞马vs水原KT音速弹
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/82095217.m3u8?token=007eJxTYJhVr7Hx+ZwVSS/Duf/cXTxrM8OZvsnKuw9dWM3l8eLJqw2pCgzJxkmJ5iYm5mYWpuYmhsZmFuaWZknmlmnGyRYGlqlJBpNLLLIbAhkZ1qrc+8/IwMjAAsQgPhOYZAaTLGCSg8HCyMDS1MjQnJPB1NLc3MzA2NQYAKC9JyY=&userUid=597760353&lts=1798861971562&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 13:00 韩篮甲 大邱石油公社飞马vs水原KT音速弹
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/62721099.m3u8?token=007eJxTYMiedmb3t3gOtiMnq3PenvKLPmS2pcK4+EuRTrVhUIqieZsCQ7JxUqK5iYm5mYWpuYmhsZmFuaVZkrllmnGyhYFlapLB5BKL7IZARoYnr9byMjIwMrAAMYjPBCaZwSQLmORgMDMyNzI0sLTkZLCwMDQ1MTM1MAUAPEYjog==&userUid=881546505&lts=1798861971559&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 13:00 韩女甲 龙仁三星女篮vsBNK釜山萨姆女篮
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/66624225.m3u8?token=007eJxTYPhjMGPuotk/Jj+V4d70svjlgmaRbts3lmZamwSnWenb+HgqMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTCmxyG4IZGTYKO2zhpGBkYEFiEF8JjDJDCZZwCQHg5mZmZGJkZEpJ4Oppbm5mYGxmSEAFKwixg==&userUid=597760361&lts=1798861972383&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 13:05 日篮超 仙台89人vs京都创荣
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/38133428.m3u8?token=007eJxTYFg7bZpAcLnEfAuVpOzs+tDoaYzaIlv3iOX0KrdEnGfZWKTAkGyclGhuYmJuZmFqbmJobGZhbmmWZG6ZZpxsYWCZmmQwucQiuyGQkYHFbpshIwOQBmIQnwlMMoNJFjDJwWBsYWhsbGJkwclgamlubmZgbGIOAI4JH2I=&userUid=597760347&lts=1798861971144&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 13:50 澳女联 悉尼FC女足vs布里斯班狮吼女足
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44668741.m3u8?token=007eJxTYJCuOqbYPykvMnHPcu4EBZ0a43N9iqbF1r9u/tCqc1//SluBIdk4KdHcxMTczMLU3MTQ2MzC3NIsydwyzTjZwsAyNclgcolFdkMgI8NB12QtRgZGBhYgBvGZwCQzmGQBkxwMJiZmQP0mhpwMFhaGpiZmpgYmAHe3IcE=&userUid=881546504&lts=1798861971558&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 13:50 澳女联 悉尼FC女足vs布里斯班狮吼女足
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/97488178.m3u8?token=007eJxTYFi2eKeZIve3lu8d/olnfU7XL7zrtjDzyKTF81t2fykNYudVYEg2Tko0NzExN7MwNTcxNDazMLc0SzK3TDNOtjCwTE0ymFxikd0QyMiQV7HSl5GBkYEFiEF8JjDJDCZZwCQHg6W5iYWFobkFJwOQMjUxMzUwAgC0gCSM&userUid=881546502&lts=1798861971146&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 14:05 日篮超 岛根魔术vs茨城机器人
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/92598595.m3u8?token=007eJxTYCjKfMPBIKV95OF+jQM/7/Hl338VU6V9cH1mMougaeKbp3cUGJKNkxLNTUzMzSxMzU0Mjc0szC3Nkswt04yTLQwsU5MMJpdYZDcEMjII2vVeYWRgZGABYhCfCUwyg0kWMMnBYGlkamlhamnKyWBqaW5uZmBsag4AO14jmA==&userUid=597760357&lts=1798861971973&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 14:05 日篮超 长崎维尔卡vs广岛蜻蜓
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/86141720.m3u8?token=007eJxTYJjdWRBy8smkP0fu7DOe4aDcOFewnOHAme0N+9xn3XJOny2jwJBsnJRobmJibmZham5iaGxmYW5plmRumWacbGFgmZpkMKnEIrshkJEhXoW/iZGBkYEFiEF8JjDJDCZZwCQHg4WZoYmhuZEBJ4OFhaGpiZmJpRkAmN8jxg==&userUid=881546496&lts=1798861970318&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 14:30 NBL 伊拉瓦拉老鹰vs凯恩斯太攀蛇
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/13024230.m3u8?token=007eJxTYJApz1tW+eoEy41dzgHV+V937lp/1vXvt0b2FSXiK7fdncqlwJBsnJRobmJibmZham5iaGxmYW5plmRumWacbGFgmZpkMLXEIrshkJFBcS2THCMDIwMLEIP4TGCSGUyygEkOBkNjAyMTI2MDTgZTS3NzMwNjM0sAx28kOw==&userUid=597760369&lts=1798861973206&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 14:30 NBL 伊拉瓦拉老鹰vs凯恩斯太攀蛇
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/36748343.m3u8?token=007eJxTYHCXLM6RZ9z+ZsXvfMmp3j+3iy1e+vsWfyBrWSZvqsl8s3oFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDySUW2Q2BjAx6okcLGRkYGViAGMRnApPMYJIFTHIwGJuZm1gYmxhzMphampubGRibWAIAaDshcA==&userUid=597760349&lts=1798861971146&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 15:00 韩女甲 新韩银行大鸟女篮vs富川KEB女篮
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/45498481.m3u8?token=007eJxTYFimt/3HvUNcoTNut3CE7eb9xO5aK1NX/YGrUv76g+AXB40UGJKNkxLNTUzMzSxMzU0Mjc0szC3Nkswt04yTLQwsU5MMJpdYZDcEMjJcEc1lZWRgZGABYhCfCUwyg0kWMMnBYGJqYmlhYmHIyWBqaW5uZmBsaggAJsojCA==&userUid=597760351&lts=1798861971559&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 15:00 澳女联 西悉尼流浪者女足vs阿德莱德联女足
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/13795214.m3u8?token=007eJxTYJA9cfXLYw7ZN2Zpl5bGHuZLW676taI3lOG218TV0ydp95gpMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTCmxyG4IZGT4uVQgnpGBkYEFiEF8JjDJDCZZwCQHg6GxuaWpkaEJJ4OFhaGpiZmpoQUAT3IjqA==&userUid=881546518&lts=1798861972795&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 16:00 澳女篮 吉朗毒液女篮vs本迪高精灵女篮
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44668741.m3u8?token=007eJxTYJCuOqbYPykvMnHPcu4EBZ0a43N9iqbF1r9u/tCqc1//SluBIdk4KdHcxMTczMLU3MTQ2MzC3NIsydwyzTjZwsAyNclgcolFdkMgI8NB12QtRgZGBhYgBvGZwCQzmGQBkxwMJiZmQP0mhpwMFhaGpiZmpgYmAHe3IcE=&userUid=881546504&lts=1798861971558&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 16:00 澳女篮 吉朗毒液女篮vs本迪高精灵女篮
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/22193521.m3u8?token=007eJxTYLght8w9VeFHtoqHbl3BMdZll15N9RM7a6epnDxpXtFVRwYFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDySUW2Q2BjAwWbU6bGBkYGViAGMRnApPMYJIFTHIwGBkZWhqbGhlyMlhYGJqamJkaGgIAVZEhTQ==&userUid=881546511&lts=1798861971974&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 16:30 NBL 阿德莱德36人vs东南墨尔本凤凰
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/93445041.m3u8?token=007eJxTYDjkWr3A4P5iEa6KrITHoQVHazddvpTMUCtYcHnR7v1Hp4QqMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTCqxyG4IZGR4+p4TSDIysAAxiM8EJpnBJAuY5GCwNDYxMTUwMeRksLAwNDUxMzUwAACA6CRU&userUid=881546500&lts=1798861970734&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 16:30 NBL 阿德莱德36人vs东南墨尔本凤凰
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/43515177.m3u8?token=007eJxTYPDY9vfjesGdnllzQqqT+x1kuKq23qvJiPD+XzX9akDUfHsFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDKSUW2Q2BjAz/Ciw+MDIwMrAAMYjPBCaZwSQLmORgMDE2NTQ1NDfnZDC1NDc3MzA2MwcAZaMkNw==&userUid=597760367&lts=1798861972796&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 16:30 缅甸联 掸邦联vs仰光城
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/13795214.m3u8?token=007eJxTYJA9cfXLYw7ZN2Zpl5bGHuZLW676taI3lOG218TV0ydp95gpMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTCmxyG4IZGT4uVQgnpGBkYEFiEF8JjDJDCZZwCQHg6GxuaWpkaEJJ4OFhaGpiZmpoQUAT3IjqA==&userUid=881546518&lts=1798861972795&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 16:40 澳超 悉尼FCvs布里斯班狮吼
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/41343413.m3u8?token=007eJxTYHhiKPg6JvrgFbm5secuHPULYt5dvNCP1+ZgQq6xcrSexRsFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDySUW2Q2BjAzObpv3MzIwMrAAMYjPBCaZwSQLmORgAOo3MQYSnAymlubmZgbGphYArfUiJw==&userUid=597760358&lts=1798861971973&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 16:40 澳超 悉尼FCvs布里斯班狮吼
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/82095217.m3u8?token=007eJxTYJhVr7Hx+ZwVSS/Duf/cXTxrM8OZvsnKuw9dWM3l8eLJqw2pCgzJxkmJ5iYm5mYWpuYmhsZmFuaWZknmlmnGyRYGlqlJBpNLLLIbAhkZ1qrc+8/IwMjAAsQgPhOYZAaTLGCSg8HCyMDS1MjQnJPB1NLc3MzA2NQYAKC9JyY=&userUid=597760353&lts=1798861971562&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 17:00 中台职大联盟 新北中信特攻vs宝岛梦想家
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/13024230.m3u8?token=007eJxTYJApz1tW+eoEy41dzgHV+V937lp/1vXvt0b2FSXiK7fdncqlwJBsnJRobmJibmZham5iaGxmYW5plmRumWacbGFgmZpkMLXEIrshkJFBcS2THCMDIwMLEIP4TGCSGUyygEkOBkNjAyMTI2MDTgZTS3NzMwNjM0sAx28kOw==&userUid=597760369&lts=1798861973206&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 17:00 缅甸联 汉达瓦迪联vs达根星
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44653434.m3u8?token=007eJxTYOAsVIvReC38xOnPzg8NT133zhDfl911ovG5afz/c/y32uYoMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTCmxyG4IZGTYudpCg5GBkYEFiEF8JjDJDCZZwCQHg4mJmamxibEJJ4OFhaEpkGNoDADE3CTS&userUid=881546513&lts=1798861972382&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 18:00 土篮超 埃森勒vs代尼兹利
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/98744395.m3u8?token=007eJxTYKi/UaO6a1WKptJBqxcX3AM07+XGrmC0M1d/fbzHMm5JxRkFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDKSUW2Q2BjAxTi+ebMDIwMrAAMYjPBCaZwSQLmORgsLQAmmRsacrJYGppbm5mADQNAOjMItk=&userUid=597760368&lts=1798861972797&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 19:00 越南杯 南定绿钢vs富寿春善
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/57373552.m3u8?token=007eJxTYAg+L5tkYPHjNXuwiUYS42mnab9WBgTErXyv9mHhhE2nP4koMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTC6xyG4IZGSY+G/6SkYGRgYWIAbxmcAkM5hkAZMcDKbmxubGpqZGnAwWFoamJmamBuYAOwckPA==&userUid=881546507&lts=1798861971560&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 19:30 中NBL 合肥狂风vs湖北文旅
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/43779629.m3u8?token=007eJxTYJh66W6tVE6byvf7So9UvCrmrdg4bfvFk/em3V5Z23yyznquAkOycVKiuYmJuZmFqbmJobGZhbmlWZK5ZZpxsoWBZWqSwaQSi+yGQEYGu9k88YwMjAwsQAziM4FJZjDJAiY5GEyMzYG6jSw5GUwtzc3NDIyNLQFNryW6&userUid=597760339&lts=1798861970317&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 19:30 中NBL 江西大谦vs重庆苏科雄狮
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/39404626.m3u8?token=007eJxTYPC1d3qszZPAJc3nc5Hln8zpnGP6QYxifyrOZya0e/hY1iowJBsnJZqbmJibWZiamxgam1mYW5olmVumGSdbGFimJhlMKbHIbghkZLBxNZ/GyMDIwALEID4TmGQGkyxgkoPB2NLEwMTMyIyTwcLC0NTEzNTQHABnAB83&userUid=881546517&lts=1798861972795&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 19:30 意甲 卡利亚里vs热那亚
+https://demo-1.qdpengsen.com/live/00584740.m3u8?hwSecret=d0f911f2c56b7ffdc8a1df72c33342c02e66fc77a0040cfff12245f8dd4a683a&hwTime=6b3878cb
+#EXTINF:-1 group-title="体育直播",预告 19:35 CBA 福建vs辽宁
+https://demo-1.qdpengsen.com/live/00593930.m3u8?hwSecret=0a862e6967fd7432465e1e2d39ed5eb7c697b606ac783bbab308cb64a66ec2ce&hwTime=6b3878cb
+#EXTINF:-1 group-title="体育直播",预告 19:35 CBA 福建vs辽宁
+https://demo-1.qdpengsen.com/live/00593930.m3u8?hwSecret=1ff3ad5eca5b3b5470e7fc881629cc058878132cf022b6c9278eea1d1bfe3d34&hwTime=6b3878cc
+#EXTINF:-1 group-title="体育直播",预告 19:35 CBA 广东vs北控
+https://demo-1.qdpengsen.com/live/00593931.m3u8?hwSecret=1bb98f9fadc14974166b1270110184a79f58c1f534658a08fa716d15c7ff370a&hwTime=6b3878cb
+#EXTINF:-1 group-title="体育直播",预告 19:35 CBA 广东vs北控
+https://demo-1.qdpengsen.com/live/00593931.m3u8?hwSecret=eed8e873c163bf7f775e7f69d8dcc9ba96bdba62f7a7c13157bfd41652a69388&hwTime=6b3878cd
+#EXTINF:-1 group-title="体育直播",预告 19:35 CBA 吉林vs同曦
+https://demo-1.qdpengsen.com/live/00593932.m3u8?hwSecret=633e08aef0a44b82928bf5c336e623e1969631402f30f707c64aff72b9e05587&hwTime=6b3878cb
+#EXTINF:-1 group-title="体育直播",预告 19:35 CBA 吉林vs同曦
+https://demo-1.qdpengsen.com/live/00593932.m3u8?hwSecret=be9d6793b0a662cf2e70a84cb8010d3c74684abb8b09230439dabbe81c0d9cc6&hwTime=6b3878cd
+#EXTINF:-1 group-title="体育直播",预告 19:35 CBA 浙江vs深圳
+https://demo-1.qdpengsen.com/live/00593933.m3u8?hwSecret=9dd7c56ef4631ad4cfb26214960ff2292761a33d6d0afb53e1a417201b32ac6d&hwTime=6b3878cc
+#EXTINF:-1 group-title="体育直播",预告 19:35 CBA 浙江vs深圳
+https://demo-1.qdpengsen.com/live/00593933.m3u8?hwSecret=97bc57b8891292af71c2bcb17a8fa81bfa5a0fc3bdb17e02c96cdf580efd5169&hwTime=6b3878cd
+#EXTINF:-1 group-title="体育直播",预告 20:00 WCBA 新疆天山女篮vs山东赤水河酒女篮
+https://demo-1.qdpengsen.com/live/00600472.m3u8?hwSecret=6ce5e0b913250b7cdd2d1f8b56f700bd0d039e0d1de292707d77111f4b6fd078&hwTime=6b3878cc
+#EXTINF:-1 group-title="体育直播",预告 20:00 WCBA 新疆天山女篮vs山东赤水河酒女篮
+https://demo-1.qdpengsen.com/live/00600472.m3u8?hwSecret=816e717035afdc2240bada9fc3675c0fd807fb85b0cef4647fe8a8ac28388691&hwTime=6b3878cd
+#EXTINF:-1 group-title="体育直播",预告 20:30 土篮超 费内巴切vs加拉塔萨雷
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/33019120.m3u8?token=007eJxTYKi+uot1U9/8iV0FE/xWnvidv1Y358PtuyX1yjZ/u3/pzDunwJBsnJRobmJibmZham5iaGxmYW5plmRumWacbGFgmZpkMLnEIrshkJHB5y0nKyMDIwMLEIP4TGCSGUyygEkOBmNjA0NLQyMDTgYLC0NTEzNTAzMAREslgg==&userUid=881546506&lts=1798861971560&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 20:30 苏超 邓迪FCvs邓迪联
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44668741.m3u8?token=007eJxTYJCuOqbYPykvMnHPcu4EBZ0a43N9iqbF1r9u/tCqc1//SluBIdk4KdHcxMTczMLU3MTQ2MzC3NIsydwyzTjZwsAyNclgcolFdkMgI8NB12QtRgZGBhYgBvGZwCQzmGQBkxwMJiZmQP0mhpwMFhaGpiZmpgYmAHe3IcE=&userUid=881546504&lts=1798861971558&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 20:30 英超 布莱顿vs曼联
+https://demo-1.qdpengsen.com/live/00584099.m3u8?hwSecret=364fb06a46c1d6f8fea09406c0fa83f7f92cfaadb543ec91e7ce6eae0d6b65eb&hwTime=6b3878ce
+#EXTINF:-1 group-title="体育直播",预告 20:30 英超 布莱顿vs曼联
+https://demo-1.qdpengsen.com/live/00584099.m3u8?hwSecret=a421ea1dfb925dbe72c011761239eff0002d86dfcd63529a3b4c3164410ab883&hwTime=6b3878cf
+#EXTINF:-1 group-title="体育直播",预告 21:00 西甲 巴列卡诺vs马竞
+https://demo-1.qdpengsen.com/live/00586083.m3u8?hwSecret=a9db51c8ff04f5269e3a96b22e1d18d4b17f9ae92e0766960f20df553c65ab2c&hwTime=6b3878cd
+#EXTINF:-1 group-title="体育直播",预告 21:00 西乙 埃瓦尔vs皇家社会B队
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/32593046.m3u8?token=007eJxTYLgVreRpdHjl7X81GeeTb9VOUpneHnjgi96Of+2Osv+62qUVGJKNkxLNTUzMzSxMzU0Mjc0szC3Nkswt04yTLQwsU5MMJpVYZDcEMjIYJ++RY2RgZGABYhCfCUwyg0kWMMnBYGxkamlsYGLGyWBqaW5uZmBsYgQAyKUkew==&userUid=597760342&lts=1798861970730&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 21:00 马来超 雪州vs吉兰丹红战士
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44653434.m3u8?token=007eJxTYOAsVIvReC38xOnPzg8NT133zhDfl911ovG5afz/c/y32uYoMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTCmxyG4IZGTYudpCg5GBkYEFiEF8JjDJDCZZwCQHg4mJmamxibEJJ4OFhaEpkGNoDADE3CTS&userUid=881546513&lts=1798861972382&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 21:30 土篮甲 卡赫拉曼马拉什vs格兹特佩
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/43779629.m3u8?token=007eJxTYJh66W6tVE6byvf7So9UvCrmrdg4bfvFk/em3V5Z23yyznquAkOycVKiuYmJuZmFqbmJobGZhbmlWZK5ZZpxsoWBZWqSwaQSi+yGQEYGu9k88YwMjAwsQAziM4FJZjDJAiY5GEyMzYG6jSw5GUwtzc3NDIyNLQFNryW6&userUid=597760339&lts=1798861970317&ttl=86400
+#EXTINF:-1 group-title="体育直播",预告 22:00 意甲 都灵vs威尼斯
+https://demo-1.qdpengsen.com/live/00584733.m3u8?hwSecret=2c18910df0d4f0128d8d30be755e426337e7254e21581bd621697ab9815256fe&hwTime=6b3878cf
+#EXTINF:-1 group-title="体育直播",预告 22:00 意甲 都灵vs威尼斯
+https://demo-1.qdpengsen.com/live/00584733.m3u8?hwSecret=d4c332ae28a2a76d216c08dc28349d8a2c8a35d0a04a7248d564287678d03c58&hwTime=6b3878d0
+#EXTINF:-1 group-title="体育直播",预告 22:00 意甲 佛罗伦萨vs拉齐奥
+https://demo-1.qdpengsen.com/live/00584738.m3u8?hwSecret=658d3e953009b990e8fcbbb6db4fee01ccff817faa08484d9cd3e024e90eebd5&hwTime=6b3878d0
+#EXTINF:-1 group-title="体育直播",预告 22:00 意甲 佛罗伦萨vs拉齐奥
+https://demo-1.qdpengsen.com/live/00584738.m3u8?hwSecret=7f4b8c7fd643238549c82f87b83fcbc46644605328bfa6e03f8e644797770541&hwTime=6b3878d1
+#EXTINF:-1 group-title="体育直播",预告 23:00 英超 阿森纳vs伊普斯维奇
+https://demo-1.qdpengsen.com/live/00584101.m3u8?hwSecret=01762b5b001a6cae5bc81d5af7dd1dcb94ee8e5e45ebbaa5b33c779dec944616&hwTime=6b3878d0
+#EXTINF:-1 group-title="体育直播",预告 23:00 英超 阿森纳vs伊普斯维奇
+https://demo-1.qdpengsen.com/live/00584101.m3u8?hwSecret=45b23b91bb961912aad76c320fc5ad117471a10787fc1a2bcf0bbc5b9b578ec4&hwTime=6b3878d1
+#EXTINF:-1 group-title="体育直播",预告 23:00 英超 布伦特福德vs水晶宫
+https://demo-1.qdpengsen.com/live/00584100.m3u8?hwSecret=cd56dad70c6d4b6124d48736f8c7287dd58a3ac7e1205e4f0d70c80c042d31cf&hwTime=6b3878d0
+#EXTINF:-1 group-title="体育直播",预告 23:00 英超 布伦特福德vs水晶宫
+https://demo-1.qdpengsen.com/live/00584100.m3u8?hwSecret=473859cf4edc44cd460690e3934fe3799e9cf807aa126afda11413d39ca40be8&hwTime=6b3878d1
+#EXTINF:-1 group-title="体育直播",预告 23:00 英超 利物浦vs考文垂
+https://demo-1.qdpengsen.com/live/00584096.m3u8?hwSecret=515b32a615342e50edb45158f9774afd7f43fe8e568824c942862a51e585f11e&hwTime=6b3878d0
+#EXTINF:-1 group-title="体育直播",预告 23:00 英超 利物浦vs考文垂
+https://demo-1.qdpengsen.com/live/00584096.m3u8?hwSecret=b2d0e25bcbb8a5ee1cf603242ecd3348c3929fd55865f96601d2c51d6e3e2c6a&hwTime=6b3878d1
+#EXTINF:-1 group-title="体育直播",预告 23:00 英超 诺丁汉森林vs富勒姆
+https://demo-1.qdpengsen.com/live/00584094.m3u8?hwSecret=54fbb9070dd597d7c827722163912ce5123cedfec1923dd26a8e77a0605828ba&hwTime=6b3878d0
+#EXTINF:-1 group-title="体育直播",预告 23:00 英超 诺丁汉森林vs富勒姆
+https://demo-1.qdpengsen.com/live/00584094.m3u8?hwSecret=6c0868f3d3640039f55936b2eef3857e4f80a5fc6c499a3266b97c5154b9f760&hwTime=6b3878d2
+#EXTINF:-1 group-title="体育直播",预告 23:00 英超 桑德兰vs赫尔城
+https://demo-1.qdpengsen.com/live/00584093.m3u8?hwSecret=c379f6876ae27137b58414bdf7b534d8479fe32e9156fe33abac891e6395dd4f&hwTime=6b3878d0
+#EXTINF:-1 group-title="体育直播",预告 23:00 英超 桑德兰vs赫尔城
+https://demo-1.qdpengsen.com/live/00584093.m3u8?hwSecret=509013df5fe845346353e11c05b5ffd2a6214726c27439326a95294815fd9c39&hwTime=6b3878d1
+#EXTINF:-1 group-title="体育直播",预告 23:15 西甲 莱万特vs瓦伦西亚
+https://demo-1.qdpengsen.com/live/00586084.m3u8?hwSecret=cc6bef27b9cd6eb9cfe2f62626618d442620ace3fada64968bb26611b5d16b5f&hwTime=6b3878d0
+#EXTINF:-1 group-title="体育直播",预告 23:15 西甲 莱万特vs瓦伦西亚
+https://demo-1.qdpengsen.com/live/00586084.m3u8?hwSecret=89e3781b0e80dbc467c2f06e5319c27825dbcf65902d351abb0332918854d3ef&hwTime=6b3878d1
+#EXTINF:-1 group-title="体育直播",预告 23:15 西乙 赫罗纳vs萨瓦德尔
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/32593046.m3u8?token=007eJxTYLgVreRpdHjl7X81GeeTb9VOUpneHnjgi96Of+2Osv+62qUVGJKNkxLNTUzMzSxMzU0Mjc0szC3Nkswt04yTLQwsU5MMJpVYZDcEMjIYJ++RY2RgZGABYhCfCUwyg0kWMMnBYGxkamlsYGLGyWBqaW5uZmBsYgQAyKUkew==&userUid=597760342&lts=1798861970730&ttl=86400
