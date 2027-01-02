@@ -1,16 +1,16 @@
 #EXTM3U
 #EXTINF:-1 group-title="央视频道",CCTV-1
-http://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8
+https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-1
-http://39.165.39.49:19901/tsfile/live/1001_1.m3u8
+https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1td.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-1
-http://39.165.150.207:19901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1ud.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-2
 http://120.70.60.179:9901/tsfile/live/1014_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-2
 http://39.165.39.49:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-2
-http://204.12.221.218:8181/3m1080p/cctv2.m3u8
+http://198.204.228.26/live/cctv2hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-3
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0003_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-3
@@ -36,17 +36,17 @@ http://120.76.248.139/live/bfgd/4200000246.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-5+
 http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
 #EXTINF:-1 group-title="央视频道",CCTV-6
-http://192.151.150.154/live/cctv6hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-6
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0006_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-6
-http://69.30.245.50/live/cctv6.m3u8
+http://198.204.228.26/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV-6
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
 #EXTINF:-1 group-title="央视频道",CCTV-7
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0007_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-7
 http://39.165.39.49:19901/tsfile/live/1007_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-7
-http://74.91.26.218:82/live/cctv7hd.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
 #EXTINF:-1 group-title="央视频道",CCTV-8
 http://107.150.60.122/live/cctv8hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-8
@@ -78,23 +78,23 @@ http://192.151.150.154/live/cctv12hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-12
 http://107.150.60.122/live/cctv12hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-13
-http://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
+https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-13
-http://107.150.60.122/live/cctv13hd.m3u8
+https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1td.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-13
-http://120.198.95.220:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&down=1
+https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1ud.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-14
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0014_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-14
 http://39.165.39.49:85/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-14
-http://198.204.228.26/live/cctv14hd.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
 #EXTINF:-1 group-title="央视频道",CCTV-15
 http://39.165.39.49:85/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-15
 http://107.150.60.122/live/cctv15hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-15
-http://204.12.221.218:8181/3m1080p/cctv15.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd
 #EXTINF:-1 group-title="央视频道",CCTV-16
 http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="央视频道",CCTV-16
@@ -196,9 +196,9 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
 #EXTINF:-1 group-title="地方卫视",四川卫视
 http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
 #EXTINF:-1 group-title="地方卫视",贵州卫视
-http://204.12.221.218:8181/3m1080p/gzws.m3u8
-#EXTINF:-1 group-title="地方卫视",贵州卫视
 http://107.150.60.122/live/gzwshd.m3u8
+#EXTINF:-1 group-title="地方卫视",贵州卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
 #EXTINF:-1 group-title="地方卫视",云南卫视
 http://192.151.150.154/live/ynwshd.m3u8
 #EXTINF:-1 group-title="地方卫视",云南卫视
@@ -264,19 +264,19 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
 #EXTINF:-1 group-title="地方卫视",东南卫视
 http://107.150.60.122/live/dnwshd.m3u8
 #EXTINF:-1 group-title="河北频道",河北卫视
-https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893479551&k=2bcd512be0dd45c2a5786cc2ebbeb999
+https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893480485&k=b01800ee8fd6fd99119336460c4a95ea
 #EXTINF:-1 group-title="河北频道",河北经济生活
-https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1893479551&k=a2a2feef967514085001d3707f9e2a75
+https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1893480485&k=baa87f9bd187401567467f10e576a8ed
 #EXTINF:-1 group-title="河北频道",河北都市
-https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1893479551&k=aa65799c7bba0582efc09eabe35d6688
+https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1893480485&k=ba64e94775c5ecca8c45ab7b78cea3e7
 #EXTINF:-1 group-title="河北频道",河北文旅体育
-https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1893479551&k=e84f333baa1ace2f1de4cc5f63bb42e6
+https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1893480485&k=60b15fef9685df3b6470389556582c4b
 #EXTINF:-1 group-title="河北频道",河北少儿科教
-https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893479551&k=8ceb4548143b5216c1738a83eaa1f485
+https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893480485&k=49bc88d24cba7d3d1973a1c751a88cf2
 #EXTINF:-1 group-title="河北频道",河北三农（原农民频道）
-https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893479551&k=f7fbb88dfa8aa79c36c3debd8915cd8e
+https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893480485&k=d60baf543c9512b3dbf835edb4f26648
 #EXTINF:-1 group-title="河北频道",河北三佳购物
-https://tv.pull.hebtv.com/zhibo/sanjiagouwu.m3u8?t=1893479551&k=3e33fa4e1280939408ff30456c5c82e2
+https://tv.pull.hebtv.com/zhibo/sanjiagouwu.m3u8?t=1893480485&k=86a0e5e572b7dac0d781fc82752a3884
 #EXTINF:-1 group-title="河北地方台",邢台综合
 http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="河北地方台",邢台生活
@@ -293,6 +293,8 @@ http://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
 http://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="河北地方台",涉县新闻
 http://jwcdnqx.hebyun.com.cn/live/SXTV1/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="河北地方台",张家口新闻
+https://nlive.zjkgdcs.com:8572/live/xwzhpd.m3u8
 #EXTINF:-1 group-title="河北地方台",丰宁综合
 http://jwcdnqx.hebyun.com.cn/live/fengningzonghe/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="河北地方台",平泉综合
