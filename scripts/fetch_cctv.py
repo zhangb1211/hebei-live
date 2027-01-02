@@ -41,8 +41,20 @@ SOURCES = [
 ]
 
 OFFICIAL = {
-    "CCTV-1": "http://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8",
-    "CCTV-13": "http://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8",
+    "CCTV-1": "https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8",
+    "CCTV-13": "https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8",
+}
+
+# 央视网官方流的低码率变体（当主线路不稳时做备选；仍是央视网域名、可用）
+OFFICIAL_ALT = {
+    "CCTV-1": [
+        "https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1td.m3u8",
+        "https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1ud.m3u8",
+    ],
+    "CCTV-13": [
+        "https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1td.m3u8",
+        "https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1ud.m3u8",
+    ],
 }
 
 LABEL = {"qing": "每小时测活", "zbds": "6小时扫描", "guovin": "每日更新", "zhi35": "每日更新2"}
@@ -236,7 +248,18 @@ def build_cctv_group():
     for c in sorted(ch, key=channel_key):
         lines = ch[c][:3]
         if c in OFFICIAL:
-            lines = [("央视网", OFFICIAL[c])] + [x for x in lines if x[1] != OFFICIAL[c]][:2]
+            # 央视网官方优先（主码率在第一位），再补低码率变体，其余第三方源靠后
+            all_off = [OFFICIAL[c]] + list(OFFICIAL_ALT.get(c, []))
+            # 央视网官方流全部排在最前（主码率 1080p → 720p → 576p），第三方源只做兜底
+            lines = [("央视网", u) for u in all_off]
+            rest = []
+            for x in lines:
+                if x[1] in set(all_off):
+                    continue
+                rest.append(x)
+            # 官方 3 条已经够用；仅当官方不足 3 条时补第三方源
+            if len(lines) < 3:
+                lines += rest[:3 - len(lines)]
         # 同一个频道只写一次名字：多条线路都挂在同名频道下，播放器（MyTV）会自动合并为
         # 该频道的多条“线路”，遥控左右键即可切换。
         for src, u in lines:
