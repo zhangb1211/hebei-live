@@ -1,192 +1,174 @@
-#EXTM3U x-tvg-url="" name="河北+央视+体育" updated="2027-01-02 09:19"
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-1
-http://173.208.212.130:8181/720p/cctv1.m3u8
+#EXTM3U x-tvg-url="" name="河北+央视+体育" updated="2027-01-02 17:10"
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-1
+http://101.35.240.114:88/live.php?id=CCTV1
 #EXTINF:-1 group-title="央视频道",CCTV-1
 https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-1
 https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1td.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-1
 https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1ud.m3u8
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-2
-http://173.208.212.130:8181/720p/cctv2.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-2
+http://101.35.240.114:88/live.php?id=CCTV2
 #EXTINF:-1 group-title="央视频道",CCTV-2
 http://120.70.60.179:9901/tsfile/live/1014_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-2
 http://39.165.39.49:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-2
-http://204.12.221.218:8181/3m1080p/cctv2.m3u8
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-3
-http://173.208.212.130:8181/720p/cctv3.m3u8
+http://198.204.228.26/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-3
+http://101.35.240.114:88/live.php?id=CCTV3
 #EXTINF:-1 group-title="央视频道",CCTV-3
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0003_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-3
 http://39.165.39.49:19901/tsfile/live/1003_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-3
 http://gmxw.7766.org:808/hls/91/index.m3u8
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-4
-http://173.208.212.130:8181/720p/cctv4.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-4
+http://101.35.240.114:88/live.php?id=CCTV4
 #EXTINF:-1 group-title="央视频道",CCTV-4
 http://192.151.150.154/live/cctv4k.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-4
 http://198.204.228.26/live/cctv4hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-4
 http://221.14.142.118:9003/hls/4/index.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="iPhone",CCTV-5
+http://101.35.240.114:88/live.php?id=CCTV5
 #EXTINF:-1 group-title="央视频道",CCTV-5
 http://39.165.39.49:85/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-5
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0005_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-5
 http://107.150.60.122/live/cctv5hd.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="iPhone",CCTV-5+
+http://101.35.240.114:88/live.php?id=CCTV5p
 #EXTINF:-1 group-title="央视频道",CCTV-5+
 http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-5+
 http://120.76.248.139/live/bfgd/4200000246.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-5+
-http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-6
-http://173.208.212.130:8181/720p/cctv6.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-6
-http://192.151.150.154/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-6
+http://101.35.240.114:88/live.php?id=CCTV6
 #EXTINF:-1 group-title="央视频道",CCTV-6
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0006_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-6
-http://69.30.245.50/live/cctv6.m3u8
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-7
-http://173.208.212.130:8181/720p/cctv7.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-7
+http://101.35.240.114:88/live.php?id=CCTV7
 #EXTINF:-1 group-title="央视频道",CCTV-7
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0007_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-7
 http://39.165.39.49:19901/tsfile/live/1007_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-7
-http://74.91.26.218:82/live/cctv7hd.m3u8
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-8
-http://173.208.212.130:8181/720p/cctv8.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-8
+http://101.35.240.114:88/live.php?id=CCTV8
 #EXTINF:-1 group-title="央视频道",CCTV-8
 http://107.150.60.122/live/cctv8hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-8
 http://39.165.39.49:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-8
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0008_1.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-9
+http://101.35.240.114:88/live.php?id=CCTV9
 #EXTINF:-1 group-title="央视频道",CCTV-9
 http://39.165.39.49:85/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-9
 https://xykt-fix.github.io/Y77.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-9
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-10
-http://173.208.212.130:8181/720p/cctv10.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-10
+http://101.35.240.114:88/live.php?id=CCTV10
 #EXTINF:-1 group-title="央视频道",CCTV-10
 http://107.150.60.122/live/cctv10hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-10
 http://120.198.95.220:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="央视频道",CCTV-10
 http://192.151.150.154/live/cctv10hd.m3u8
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-11
-http://173.208.212.130:8181/720p/cctv11.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-11
+http://101.35.240.114:88/live.php?id=CCTV11
 #EXTINF:-1 group-title="央视频道",CCTV-11
 http://107.150.60.122/live/cctv11hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-11
 http://39.165.39.49:85/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-11
 http://120.198.95.220:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-12
+http://101.35.240.114:88/live.php?id=CCTV12
 #EXTINF:-1 group-title="央视频道",CCTV-12
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0012_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-12
 http://192.151.150.154/live/cctv12hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-12
 http://107.150.60.122/live/cctv12hd.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-13
+http://101.35.240.114:88/live.php?id=CCTV13
 #EXTINF:-1 group-title="央视频道",CCTV-13
 https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-13
 https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1td.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-13
 https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1ud.m3u8
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-14
-http://173.208.212.130:8181/720p/cctv14.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-14
+http://101.35.240.114:88/live.php?id=CCTV14
 #EXTINF:-1 group-title="央视频道",CCTV-14
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0014_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-14
 http://39.165.39.49:85/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-14
 http://198.204.228.26/live/cctv14hd.m3u8
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-15
-http://173.208.212.130:8181/720p/cctv15.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-15
+http://101.35.240.114:88/live.php?id=CCTV15
 #EXTINF:-1 group-title="央视频道",CCTV-15
 http://39.165.39.49:85/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-15
 http://107.150.60.122/live/cctv15hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-15
-http://204.12.221.218:8181/3m1080p/cctv15.m3u8
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-16
-http://173.208.212.130:8181/720p/cctv16.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd
 #EXTINF:-1 group-title="央视频道",CCTV-16
 http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="央视频道",CCTV-16
 http://107.150.60.122/live/cctv16hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-16
 http://gmxw.7766.org:808/hls/169/index.m3u8
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-17
-http://173.208.212.130:8181/720p/cctv17.m3u8
+#EXTINF:-1 group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-17
+http://101.35.240.114:88/live.php?id=CCTV17
 #EXTINF:-1 group-title="央视频道",CCTV-17
 http://39.165.39.49:85/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV-17
 http://107.150.60.122/live/cctv17hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-17
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-第一剧场
-http://173.208.212.130:8181/720p/dyjc.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-第一剧场
 http://107.150.60.122/live/dyjc.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-第一剧场
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
 #EXTINF:-1 group-title="央视频道",CCTV-第一剧场
 http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-风云剧场
-http://173.208.212.130:8181/720p/fyjc.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-风云剧场
 http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视频道",CCTV-风云剧场
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyjc
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-风云音乐
-http://173.208.212.130:8181/720p/fyyy.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-风云音乐
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy
 #EXTINF:-1 group-title="央视频道",CCTV-风云音乐
 http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-风云足球
-http://173.208.212.130:8181/720p/fyzq.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-风云足球
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq
 #EXTINF:-1 group-title="央视频道",CCTV-风云足球
 http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-怀旧剧场
-http://173.208.212.130:8181/720p/hjjc.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-怀旧剧场
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hjjc
 #EXTINF:-1 group-title="央视频道",CCTV-怀旧剧场
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-女性时尚
-http://173.208.212.130:8181/720p/nxss.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-女性时尚
 http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视频道",CCTV-女性时尚
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-世界地理
-http://173.208.212.130:8181/720p/sjdl.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-世界地理
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl
 #EXTINF:-1 group-title="央视频道",CCTV-世界地理
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-卫生健康
-http://173.208.212.130:8181/720p/wsjk.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-卫生健康
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wsjk
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-央视文化精品
-http://173.208.212.130:8181/720p/ysjp.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-央视文化精品
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ysjp
-#EXTINF:-1 group-title="央视频道" http-user-agent="Mozilla/5.0",CCTV-央视台球
-http://173.208.212.130:8181/720p/ystq.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-央视台球
 http://107.150.60.122/live/ystq.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-央视台球
@@ -280,11 +262,11 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd
 #EXTINF:-1 group-title="地方卫视",四川卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
 #EXTINF:-1 group-title="地方卫视",四川卫视
-http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
-#EXTINF:-1 group-title="地方卫视",贵州卫视
-http://204.12.221.218:8181/3m1080p/gzws.m3u8
+http://107.150.60.122/live/scwshd.m3u8
 #EXTINF:-1 group-title="地方卫视",贵州卫视
 http://107.150.60.122/live/gzwshd.m3u8
+#EXTINF:-1 group-title="地方卫视",贵州卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
 #EXTINF:-1 group-title="地方卫视",云南卫视
 http://192.151.150.154/live/ynwshd.m3u8
 #EXTINF:-1 group-title="地方卫视",云南卫视
@@ -350,19 +332,19 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
 #EXTINF:-1 group-title="地方卫视",东南卫视
 http://107.150.60.122/live/dnwshd.m3u8
 #EXTINF:-1 group-title="河北频道",河北卫视
-https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893488917&k=3b5b97b78550eae2863b6ddf33c4765e
+https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893482512&k=d80f283ee38e906ac70bebc96d1ef14d
 #EXTINF:-1 group-title="河北频道",河北经济生活
-https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1893488917&k=c7ed9946aef2ed04e87304b0cc977661
+https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1893482512&k=f0c27e841ffe4d025a834d8fefe5959f
 #EXTINF:-1 group-title="河北频道",河北都市
-https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1893488917&k=ad9b64e4cd5426911ebcf4296c82f062
+https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1893482512&k=e2860d75c6277be201bc47334dd245cc
 #EXTINF:-1 group-title="河北频道",河北文旅体育
-https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1893488917&k=e446aac0e472d16e8c6134d8ce328d63
+https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1893482512&k=c35817bc350b4cf00a94c25e1eb60a81
 #EXTINF:-1 group-title="河北频道",河北少儿科教
-https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893488917&k=85729bfd4e58e389aa16f1f9788da0a4
+https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893482512&k=5952a514d42389403a0c58df1895b8d8
 #EXTINF:-1 group-title="河北频道",河北三农（原农民频道）
-https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893488917&k=64c8db6db75e4fd8bd6707f14662afa9
+https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893482512&k=9ff8390a01878264eb2016807a8da905
 #EXTINF:-1 group-title="河北频道",河北三佳购物
-https://tv.pull.hebtv.com/zhibo/sanjiagouwu.m3u8?t=1893488917&k=cc8133c699c5b0cfe48fc5fa13a1eeea
+https://tv.pull.hebtv.com/zhibo/sanjiagouwu.m3u8?t=1893482512&k=53cba879f9174d55914639cac6effe8a
 #EXTINF:-1 group-title="河北地方台",邢台综合
 http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="河北地方台",邢台生活
@@ -379,6 +361,8 @@ http://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
 http://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="河北地方台",涉县新闻
 http://jwcdnqx.hebyun.com.cn/live/SXTV1/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="河北地方台",张家口新闻
+https://nlive.zjkgdcs.com:8572/live/xwzhpd.m3u8
 #EXTINF:-1 group-title="河北地方台",丰宁综合
 http://jwcdnqx.hebyun.com.cn/live/fengningzonghe/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="河北地方台",平泉综合
@@ -403,141 +387,111 @@ http://jwcdnqx.hebyun.com.cn/live/qyxwpd/1500k/tzwj_video.m3u8
 http://jwcdnqx.hebyun.com.cn/live/jiyunlaiyuan/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="河北地方台",昌黎综合
 http://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
-#EXTINF:-1 group-title="体育直播",NBA 爵士vs凯尔特人 01-02 10:30
-https://demo-1.qdpengsen.com/live/10022600491.m3u8?hwSecret=ec853ee66bcb28d3d08d7d7bced8594e9c68f4a98525b27761952836a586d354&hwTime=6b3878b5
-#EXTINF:-1 group-title="体育直播",NBA 爵士vs凯尔特人 01-02 10:30
-https://demo-1.qdpengsen.com/live/00588663.m3u8?hwSecret=692dd6520ce25d11971093f00b41b685cf3ec1338dd98f891be9fad77303ea71&hwTime=6b3878b4
-#EXTINF:-1 group-title="体育直播",NBA 爵士vs凯尔特人 01-02 10:30
-https://demo-1.qdpengsen.com/live/10022600491.m3u8?hwSecret=efdac996a5fb9cee92ac75732691133e601562f831eed3fb786fbb706273181f&hwTime=6b3878ad
-#EXTINF:-1 group-title="体育直播",澳女篮 塔斯马尼亚珍宝女篮vs珀斯山猫女篮 01-02 12:00
-https://v.amemfh.com/live/100437.m3u8?txSecret=34cf1af8a404b4158c3082b4e2274406&txTime=6B387F94&sign=7b90fbbc38ecac1f
-#EXTINF:-1 group-title="体育直播",澳超 惠灵顿凤凰vs纽卡斯尔喷气机 01-02 12:00
-https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4590433_gqzm.m3u8?auth_key=1798866227-0-0-2fea51fef440a3bcf42f62536720d40f&token=d995f046c49e443b&device=4&platform=rrty
-#EXTINF:-1 group-title="体育直播",澳超 惠灵顿凤凰vs纽卡斯尔喷气机 01-02 12:00
-https://play3.ubiutpp.com/live/1178908571_2243007967.m3u8?txSecret=7f0c276bf44194b6b7bec52af0dce62e&txTime=6B38853D&t=1798862637326
-#EXTINF:-1 group-title="体育直播",预告 13:00 韩篮甲 高阳索诺天枪vs釜山宙斯盾
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/43515177.m3u8?token=007eJxTYPDY9vfjesGdnllzQqqT+x1kuKq23qvJiPD+XzX9akDUfHsFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDKSUW2Q2BjAz/Ciw+MDIwMrAAMYjPBCaZwSQLmORgMDE2NTQ1NDfnZDC1NDc3MzA2MwcAZaMkNw==&userUid=597760367&lts=1798861972796&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 13:00 韩篮甲 高阳索诺天枪vs釜山宙斯盾
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/45498481.m3u8?token=007eJxTYFimt/3HvUNcoTNut3CE7eb9xO5aK1NX/YGrUv76g+AXB40UGJKNkxLNTUzMzSxMzU0Mjc0szC3Nkswt04yTLQwsU5MMJpdYZDcEMjJcEc1lZWRgZGABYhCfCUwyg0kWMMnBYGJqYmlhYmHIyWBqaW5uZmBsaggAJsojCA==&userUid=597760351&lts=1798861971559&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 13:00 韩篮甲 大邱石油公社飞马vs水原KT音速弹
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/82095217.m3u8?token=007eJxTYJhVr7Hx+ZwVSS/Duf/cXTxrM8OZvsnKuw9dWM3l8eLJqw2pCgzJxkmJ5iYm5mYWpuYmhsZmFuaWZknmlmnGyRYGlqlJBpNLLLIbAhkZ1qrc+8/IwMjAAsQgPhOYZAaTLGCSg8HCyMDS1MjQnJPB1NLc3MzA2NQYAKC9JyY=&userUid=597760353&lts=1798861971562&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 13:00 韩篮甲 大邱石油公社飞马vs水原KT音速弹
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/62721099.m3u8?token=007eJxTYMiedmb3t3gOtiMnq3PenvKLPmS2pcK4+EuRTrVhUIqieZsCQ7JxUqK5iYm5mYWpuYmhsZmFuaVZkrllmnGyhYFlapLB5BKL7IZARoYnr9byMjIwMrAAMYjPBCaZwSQLmORgMDMyNzI0sLTkZLCwMDQ1MTM1MAUAPEYjog==&userUid=881546505&lts=1798861971559&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 13:00 韩女甲 龙仁三星女篮vsBNK釜山萨姆女篮
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/66624225.m3u8?token=007eJxTYPhjMGPuotk/Jj+V4d70svjlgmaRbts3lmZamwSnWenb+HgqMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTCmxyG4IZGTYKO2zhpGBkYEFiEF8JjDJDCZZwCQHg5mZmZGJkZEpJ4Oppbm5mYGxmSEAFKwixg==&userUid=597760361&lts=1798861972383&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 13:05 日篮超 仙台89人vs京都创荣
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/38133428.m3u8?token=007eJxTYFg7bZpAcLnEfAuVpOzs+tDoaYzaIlv3iOX0KrdEnGfZWKTAkGyclGhuYmJuZmFqbmJobGZhbmmWZG6ZZpxsYWCZmmQwucQiuyGQkYHFbpshIwOQBmIQnwlMMoNJFjDJwWBsYWhsbGJkwclgamlubmZgbGIOAI4JH2I=&userUid=597760347&lts=1798861971144&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 13:50 澳女联 悉尼FC女足vs布里斯班狮吼女足
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44668741.m3u8?token=007eJxTYJCuOqbYPykvMnHPcu4EBZ0a43N9iqbF1r9u/tCqc1//SluBIdk4KdHcxMTczMLU3MTQ2MzC3NIsydwyzTjZwsAyNclgcolFdkMgI8NB12QtRgZGBhYgBvGZwCQzmGQBkxwMJiZmQP0mhpwMFhaGpiZmpgYmAHe3IcE=&userUid=881546504&lts=1798861971558&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 13:50 澳女联 悉尼FC女足vs布里斯班狮吼女足
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/97488178.m3u8?token=007eJxTYFi2eKeZIve3lu8d/olnfU7XL7zrtjDzyKTF81t2fykNYudVYEg2Tko0NzExN7MwNTcxNDazMLc0SzK3TDNOtjCwTE0ymFxikd0QyMiQV7HSl5GBkYEFiEF8JjDJDCZZwCQHg6W5iYWFobkFJwOQMjUxMzUwAgC0gCSM&userUid=881546502&lts=1798861971146&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 14:05 日篮超 岛根魔术vs茨城机器人
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/92598595.m3u8?token=007eJxTYCjKfMPBIKV95OF+jQM/7/Hl338VU6V9cH1mMougaeKbp3cUGJKNkxLNTUzMzSxMzU0Mjc0szC3Nkswt04yTLQwsU5MMJpdYZDcEMjII2vVeYWRgZGABYhCfCUwyg0kWMMnBYGlkamlhamnKyWBqaW5uZmBsag4AO14jmA==&userUid=597760357&lts=1798861971973&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 14:05 日篮超 长崎维尔卡vs广岛蜻蜓
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/86141720.m3u8?token=007eJxTYJjdWRBy8smkP0fu7DOe4aDcOFewnOHAme0N+9xn3XJOny2jwJBsnJRobmJibmZham5iaGxmYW5plmRumWacbGFgmZpkMKnEIrshkJEhXoW/iZGBkYEFiEF8JjDJDCZZwCQHg4WZoYmhuZEBJ4OFhaGpiZmJpRkAmN8jxg==&userUid=881546496&lts=1798861970318&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 14:30 NBL 伊拉瓦拉老鹰vs凯恩斯太攀蛇
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/13024230.m3u8?token=007eJxTYJApz1tW+eoEy41dzgHV+V937lp/1vXvt0b2FSXiK7fdncqlwJBsnJRobmJibmZham5iaGxmYW5plmRumWacbGFgmZpkMLXEIrshkJFBcS2THCMDIwMLEIP4TGCSGUyygEkOBkNjAyMTI2MDTgZTS3NzMwNjM0sAx28kOw==&userUid=597760369&lts=1798861973206&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 14:30 NBL 伊拉瓦拉老鹰vs凯恩斯太攀蛇
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/36748343.m3u8?token=007eJxTYHCXLM6RZ9z+ZsXvfMmp3j+3iy1e+vsWfyBrWSZvqsl8s3oFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDySUW2Q2BjAx6okcLGRkYGViAGMRnApPMYJIFTHIwGJuZm1gYmxhzMphampubGRibWAIAaDshcA==&userUid=597760349&lts=1798861971146&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 15:00 韩女甲 新韩银行大鸟女篮vs富川KEB女篮
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/45498481.m3u8?token=007eJxTYFimt/3HvUNcoTNut3CE7eb9xO5aK1NX/YGrUv76g+AXB40UGJKNkxLNTUzMzSxMzU0Mjc0szC3Nkswt04yTLQwsU5MMJpdYZDcEMjJcEc1lZWRgZGABYhCfCUwyg0kWMMnBYGJqYmlhYmHIyWBqaW5uZmBsaggAJsojCA==&userUid=597760351&lts=1798861971559&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 15:00 澳女联 西悉尼流浪者女足vs阿德莱德联女足
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/13795214.m3u8?token=007eJxTYJA9cfXLYw7ZN2Zpl5bGHuZLW676taI3lOG218TV0ydp95gpMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTCmxyG4IZGT4uVQgnpGBkYEFiEF8JjDJDCZZwCQHg6GxuaWpkaEJJ4OFhaGpiZmpoQUAT3IjqA==&userUid=881546518&lts=1798861972795&ttl=86400
+#EXTINF:-1 group-title="体育直播",澳女联 悉尼FC女足vs布里斯班狮吼女足 01-02 13:50
+https://play1.ubiutpp.com/live/111470737623_3547613610.m3u8?txSecret=7fd5334e01df55da83df6c15f8b760cf&txTime=6B38B3FB&t=1798874603013
+#EXTINF:-1 group-title="体育直播",日篮超 岛根魔术vs茨城机器人 01-02 14:05
+https://rrty-sound.hunbiad.cn/rrty/hd-en-2-3934533_gqzm.m3u8?auth_key=1798878470-0-0-226b7cf2dd7b3b2595a039649287a316&token=d5cd4aad32f45adb&device=4&platform=rrty
+#EXTINF:-1 group-title="体育直播",日篮超 长崎维尔卡vs广岛蜻蜓 01-02 14:05
+https://rrty-sound.hunbiad.cn/rrty/hd-en-2-3934826_gqzm.m3u8?auth_key=1798878490-0-0-658e776dd8d4f72b278f2c289fe67a58&token=c85a72d93341ad42&device=4&platform=rrty
+#EXTINF:-1 group-title="体育直播",NBL 伊拉瓦拉老鹰vs凯恩斯太攀蛇 01-02 14:30
+https://rrty-sound.hunbiad.cn/rrty/hd-en-2-3925913_gqzm.m3u8?auth_key=1798878290-0-0-c4d93bf919620e4c0c0411fae6761de4&token=90b0da5ae2da1b64&device=4&platform=rrty
+#EXTINF:-1 group-title="体育直播",NBL 伊拉瓦拉老鹰vs凯恩斯太攀蛇 01-02 14:30
+https://v.amemfh.com/live/100372.m3u8?txSecret=844cbc554b0e5b1da1c2b41140acefa3&txTime=6B38ADFD&sign=7c566fb3a713ec7b
+#EXTINF:-1 group-title="体育直播",韩女甲 新韩银行大鸟女篮vs富川KEB女篮 01-02 15:00
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/45498481.m3u8?token=007eJxTYCjQvPf+mOLf6Zm2MzrOmNtmRHWlNUw0M1J9kn+7Ol0v30iBIdk4KdHcxMTczMLU3MTQ2MzC3NIsydwyzTjZwsAyNcng8DyL7IZARoZ5jv6TGRkYGViAGMRnApPMYJIFTHIwmJiaWFqYWBhyMlhYGJqaWJgYGwMAAtci+Q==&userUid=881548433&lts=1798872771928&ttl=86400
+#EXTINF:-1 group-title="体育直播",韩女甲 新韩银行大鸟女篮vs富川KEB女篮 01-02 15:00
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/20387386.m3u8?token=007eJxTYHi/ZbVa+ultju/kpZquhCzgFl/5+5xWj/sPn33zFTYqskcqMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZHJ5nkd0QyMjwiWvzRkYGRgYWIAbxmcAkM5hkAZMcDEYGxhbmxhZmnAymlubmZkaG5gYAW/IkDg==&userUid=597762170&lts=1798872771099&ttl=86400
+#EXTINF:-1 group-title="体育直播",澳女联 西悉尼流浪者女足vs阿德莱德联女足 01-02 15:00
+https://play4.ubiutpp.com/live/112068230229_437426121.m3u8?txSecret=fffaaa9ec85f45f3b270f0ec07027eed&txTime=6B38B3FB&t=1798874603012
 #EXTINF:-1 group-title="体育直播",预告 16:00 澳女篮 吉朗毒液女篮vs本迪高精灵女篮
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44668741.m3u8?token=007eJxTYJCuOqbYPykvMnHPcu4EBZ0a43N9iqbF1r9u/tCqc1//SluBIdk4KdHcxMTczMLU3MTQ2MzC3NIsydwyzTjZwsAyNclgcolFdkMgI8NB12QtRgZGBhYgBvGZwCQzmGQBkxwMJiZmQP0mhpwMFhaGpiZmpgYmAHe3IcE=&userUid=881546504&lts=1798861971558&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44668741.m3u8?token=007eJxTYNhx/ezGR/85pT1f5QvdYC9MPmv4+HS10oaQUqWjjrf3pCxUYEg2Tko0NzExN7MwNTcxNDazMLc0SzK3TDNOtjCwTE0yODzPIrshkJGh6MJ3AUYGRgYWIAbxmcAkM5hkAZMcDCYmZkD9JoacDBYWhqYmFibGBgDxaiVk&userUid=881548430&lts=1798872771920&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 16:00 澳女篮 吉朗毒液女篮vs本迪高精灵女篮
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/22193521.m3u8?token=007eJxTYLght8w9VeFHtoqHbl3BMdZll15N9RM7a6epnDxpXtFVRwYFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDySUW2Q2BjAwWbU6bGBkYGViAGMRnApPMYJIFTHIwGBkZWhqbGhlyMlhYGJqamJkaGgIAVZEhTQ==&userUid=881546511&lts=1798861971974&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/22193521.m3u8?token=007eJxTYFi06+A0i/3bjfa2d7+s0ux/sDJi21f+RbN15ueZrnm2VTFBgSHZOCnR3MTE3MzC1NzE0NjMwtzSLMncMs042cLAMjXJ4Mg8i+yGQEaGL1rPbjMyMDKwADGIzwQmmcEkC5jkYDAyMrQ0NjUy5GQwtTQ3NzMytDAGAE9aJn8=&userUid=597762183&lts=1798872772333&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 16:30 NBL 阿德莱德36人vs东南墨尔本凤凰
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/93445041.m3u8?token=007eJxTYDjkWr3A4P5iEa6KrITHoQVHazddvpTMUCtYcHnR7v1Hp4QqMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTCqxyG4IZGR4+p4TSDIysAAxiM8EJpnBJAuY5GCwNDYxMTUwMeRksLAwNDUxMzUwAACA6CRU&userUid=881546500&lts=1798861970734&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/93445041.m3u8?token=007eJxTYCgsfX9od3DJ3k87t175K/PbxPaM2/c1bA9j2FYaRv32jshQYEg2Tko0NzExN7MwNTcxNDazMLc0SzK3TDNOtjCwTE0yODzPIrshkJHhR+1+OUYGRgYWIAbxmcAkM5hkAZMcDJbGJiamBiaGnAymlubmZkaG5sYAWlUmMQ==&userUid=597762173&lts=1798872771109&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 16:30 NBL 阿德莱德36人vs东南墨尔本凤凰
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/43515177.m3u8?token=007eJxTYPDY9vfjesGdnllzQqqT+x1kuKq23qvJiPD+XzX9akDUfHsFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDKSUW2Q2BjAz/Ciw+MDIwMrAAMYjPBCaZwSQLmORgMDE2NTQ1NDfnZDC1NDc3MzA2MwcAZaMkNw==&userUid=597760367&lts=1798861972796&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/43515177.m3u8?token=007eJxTYDj9ZHZD2dJFDDHHLn1veM7Rye4wMU2E0WVDSfMsfV218iMKDMnGSYnmJibmZham5iaGxmYW5pZmSeaWacbJFgaWqUkGR+dZZDcEMjLwydk7MzIwMrAAMYjPBCaZwSQLmORgMDE2NTQ1NDfnZLCwMDQ1sTAxMQUAyDAhyg==&userUid=881548445&lts=1798872773153&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 16:30 缅甸联 掸邦联vs仰光城
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/13795214.m3u8?token=007eJxTYJA9cfXLYw7ZN2Zpl5bGHuZLW676taI3lOG218TV0ydp95gpMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTCmxyG4IZGT4uVQgnpGBkYEFiEF8JjDJDCZZwCQHg6GxuaWpkaEJJ4OFhaGpiZmpoQUAT3IjqA==&userUid=881546518&lts=1798861972795&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/13795214.m3u8?token=007eJxTYMia9uqs/2mZjzHrvvScFROsUbp0qfpS3Bnb9++ZK87tNZqowJBsnJRobmJibmZham5iaGxmYW5plmRumWacbGFgmZpkcHSeRXZDICPDyQPbDzIyMDKwADGIzwQmmcEkC5jkYDA0Nrc0NTI04WSwsDA0NbEwMTEBAH9wJxU=&userUid=881548444&lts=1798872773152&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 16:40 澳超 悉尼FCvs布里斯班狮吼
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/41343413.m3u8?token=007eJxTYHhiKPg6JvrgFbm5secuHPULYt5dvNCP1+ZgQq6xcrSexRsFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDySUW2Q2BjAzObpv3MzIwMrAAMYjPBCaZwSQLmORgAOo3MQYSnAymlubmZgbGphYArfUiJw==&userUid=597760358&lts=1798861971973&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/41343413.m3u8?token=007eJxTYFjQ8N7et2feicCJjtJzpNLqP3+2UvqRkVLgoeA8mS9i83UFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDI/MsshsCGRm45/1dwcjAyMACxCA+E5hkBpMsYJKDAajfxBhIcDJYWBiamliYGJsDAA8UI2s=&userUid=881548437&lts=1798872772338&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 16:40 澳超 悉尼FCvs布里斯班狮吼
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/82095217.m3u8?token=007eJxTYJhVr7Hx+ZwVSS/Duf/cXTxrM8OZvsnKuw9dWM3l8eLJqw2pCgzJxkmJ5iYm5mYWpuYmhsZmFuaWZknmlmnGyRYGlqlJBpNLLLIbAhkZ1qrc+8/IwMjAAsQgPhOYZAaTLGCSg8HCyMDS1MjQnJPB1NLc3MzA2NQYAKC9JyY=&userUid=597760353&lts=1798861971562&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/82095217.m3u8?token=007eJxTYOj/I1DYGm/969qqc/NPa3HOWDrl2b/OAN9dkcuemF97+INBgSHZOCnR3MTE3MzC1NzE0NjMwtzSLMncMs042cLAMjXJ4Mg8i+yGQEYGr2mbHjIyMDKwADGIzwQmmcEkC5jkYLAwMrA0NTI052QwtTQ3NzMytDAEAIskJv0=&userUid=597762181&lts=1798872772327&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 17:00 中台职大联盟 新北中信特攻vs宝岛梦想家
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/13024230.m3u8?token=007eJxTYJApz1tW+eoEy41dzgHV+V937lp/1vXvt0b2FSXiK7fdncqlwJBsnJRobmJibmZham5iaGxmYW5plmRumWacbGFgmZpkMLXEIrshkJFBcS2THCMDIwMLEIP4TGCSGUyygEkOBkNjAyMTI2MDTgZTS3NzMwNjM0sAx28kOw==&userUid=597760369&lts=1798861973206&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/13024230.m3u8?token=007eJxTYGiPuxPhUD/9nMzO/maNmQpSlpJbzj1f77nSY8sRqWUqv3gUGJKNkxLNTUzMzSxMzU0Mjc0szC3Nkswt04yTLQwsU5MMjs6zyG4IZGToP7p/NyMDIwMLEIP4TGCSGUyygEkOBkNjAyMTI2MDTgYLC0NTEwsTEwsALiokAQ==&userUid=881548448&lts=1798872773563&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 17:00 缅甸联 汉达瓦迪联vs达根星
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44653434.m3u8?token=007eJxTYOAsVIvReC38xOnPzg8NT133zhDfl911ovG5afz/c/y32uYoMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTCmxyG4IZGTYudpCg5GBkYEFiEF8JjDJDCZZwCQHg4mJmamxibEJJ4OFhaEpkGNoDADE3CTS&userUid=881546513&lts=1798861972382&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44653434.m3u8?token=007eJxTYGismKKl52XswLLuDmsae4nT3MZnCg4etSr/S8RMEpb99lRgSDZOSjQ3MTE3szA1NzE0NrMwtzRLMrdMM062MLBMTTI4Ms8iuyGQkeGt0e+ZjAyMDCxADOIzgUlmMMkCJjkYTEzMTI1NjE04GUwtzc3NjAwtTAEDGSF+&userUid=597762185&lts=1798872772740&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 18:00 土篮超 埃森勒vs代尼兹利
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/98744395.m3u8?token=007eJxTYKi/UaO6a1WKptJBqxcX3AM07+XGrmC0M1d/fbzHMm5JxRkFhmTjpERzExNzMwtTcxNDYzMLc0uzJHPLNONkCwPL1CSDKSUW2Q2BjAxTi+ebMDIwMrAAMYjPBCaZwSQLmORgsLQAmmRsacrJYGppbm5mADQNAOjMItk=&userUid=597760368&lts=1798861972797&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/98744395.m3u8?token=007eJxTYJB/dFxR4dEXuxk9TUFpE3vFn2bwWl7qiz4z72jgKXbW27MVGJKNkxLNTUzMzSxMzU0Mjc0szC3Nkswt04yTLQwsU5MMjs6zyG4IZGRIkXyhycjAyMACxCA+E5hkBpMsYJKDwdICaJKxpSkng6mlubmZkaGlIQA2iSOF&userUid=597762191&lts=1798872773161&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 19:00 越南杯 南定绿钢vs富寿春善
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/57373552.m3u8?token=007eJxTYAg+L5tkYPHjNXuwiUYS42mnab9WBgTErXyv9mHhhE2nP4koMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTC6xyG4IZGSY+G/6SkYGRgYWIAbxmcAkM5hkAZMcDKbmxubGpqZGnAwWFoamJmamBuYAOwckPA==&userUid=881546507&lts=1798861971560&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/57373552.m3u8?token=007eJxTYPB+mO4uy73oyvf1/7tvLJTvDfvxJavxTiHTkZTFORVWG+4oMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZHJ5nkd0QyMiwcG16JSMDIwMLEIP4TGCSGUyygEkOBlNzY3NjU1MjTgZTS3NzMyNDc0sAMPkmEQ==&userUid=597762179&lts=1798872771922&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 19:30 中NBL 合肥狂风vs湖北文旅
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/43779629.m3u8?token=007eJxTYJh66W6tVE6byvf7So9UvCrmrdg4bfvFk/em3V5Z23yyznquAkOycVKiuYmJuZmFqbmJobGZhbmlWZK5ZZpxsoWBZWqSwaQSi+yGQEYGu9k88YwMjAwsQAziM4FJZjDJAiY5GEyMzYG6jSw5GUwtzc3NDIyNLQFNryW6&userUid=597760339&lts=1798861970317&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/43779629.m3u8?token=007eJxTYJjF89Zrg8o84a9lb/UWcPlr3n1YXnJQjuFJ6vUdjZkaq5coMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZHJpnkd0QyMhgVPvFnpGBkYEFiEF8JjDJDCZZwCQHg4mxOVC3kSUng4WFoamJhYmhJQBBMCPW&userUid=881548419&lts=1798872770686&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 19:30 中NBL 江西大谦vs重庆苏科雄狮
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/39404626.m3u8?token=007eJxTYPC1d3qszZPAJc3nc5Hln8zpnGP6QYxifyrOZya0e/hY1iowJBsnJZqbmJibWZiamxgam1mYW5olmVumGSdbGFimJhlMKbHIbghkZLBxNZ/GyMDIwALEID4TmGQGkyxgkoPB2NLEwMTMyIyTwcLC0NTEzNTQHABnAB83&userUid=881546517&lts=1798861972795&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/39404626.m3u8?token=007eJxTYLj5/Jib+y7vLyZ/Dk6rkrr6apWrgLjqUstdEv9OaDxoVvyrwJBsnJRobmJibmZham5iaGxmYW5plmRumWacbGFgmZpkcHSeRXZDICNDOVv0UkYGRgYWIAbxmcAkM5hkAZMcDMaWJgYmZkZmnAymlubmZkaGFpYA49ok4g==&userUid=597762189&lts=1798872773152&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 19:30 意甲 卡利亚里vs热那亚
-https://demo-1.qdpengsen.com/live/00584740.m3u8?hwSecret=d0f911f2c56b7ffdc8a1df72c33342c02e66fc77a0040cfff12245f8dd4a683a&hwTime=6b3878cb
+https://demo-1.qdpengsen.com/live/00584740.m3u8?hwSecret=b379a220876a838cb48d515fc4a5680718b4aa1a6bf26ef3f93b00e23e0be3e9&hwTime=6b38a7aa
+#EXTINF:-1 group-title="体育直播",预告 19:30 意甲 卡利亚里vs热那亚
+https://demo-1.qdpengsen.com/live/00584740.m3u8?hwSecret=689a42d1df240f7824bb92c0d36afceb80b7791d4526633e7acebb1721cc1489&hwTime=6b38a7a2
 #EXTINF:-1 group-title="体育直播",预告 19:35 CBA 福建vs辽宁
-https://demo-1.qdpengsen.com/live/00593930.m3u8?hwSecret=0a862e6967fd7432465e1e2d39ed5eb7c697b606ac783bbab308cb64a66ec2ce&hwTime=6b3878cb
-#EXTINF:-1 group-title="体育直播",预告 19:35 CBA 福建vs辽宁
-https://demo-1.qdpengsen.com/live/00593930.m3u8?hwSecret=1ff3ad5eca5b3b5470e7fc881629cc058878132cf022b6c9278eea1d1bfe3d34&hwTime=6b3878cc
+https://demo-1.qdpengsen.com/live/00593930.m3u8?hwSecret=afeeea5e2e4d36f959bfc144e67426de6b7ca37448d227391d3ca665961edaac&hwTime=6b38a7ad
 #EXTINF:-1 group-title="体育直播",预告 19:35 CBA 广东vs北控
-https://demo-1.qdpengsen.com/live/00593931.m3u8?hwSecret=1bb98f9fadc14974166b1270110184a79f58c1f534658a08fa716d15c7ff370a&hwTime=6b3878cb
-#EXTINF:-1 group-title="体育直播",预告 19:35 CBA 广东vs北控
-https://demo-1.qdpengsen.com/live/00593931.m3u8?hwSecret=eed8e873c163bf7f775e7f69d8dcc9ba96bdba62f7a7c13157bfd41652a69388&hwTime=6b3878cd
+https://demo-1.qdpengsen.com/live/00593931.m3u8?hwSecret=3c945aeb5ba650dc00cf825963ab8c25db687f16fa10823620c39fdb0e061688&hwTime=6b38a7b2
 #EXTINF:-1 group-title="体育直播",预告 19:35 CBA 吉林vs同曦
-https://demo-1.qdpengsen.com/live/00593932.m3u8?hwSecret=633e08aef0a44b82928bf5c336e623e1969631402f30f707c64aff72b9e05587&hwTime=6b3878cb
+https://demo-1.qdpengsen.com/live/00593932.m3u8?hwSecret=20f0db605f39da007543c61b5343ea64c8cd03e1443b55f9ed56b44defe64613&hwTime=6b38a7ab
 #EXTINF:-1 group-title="体育直播",预告 19:35 CBA 吉林vs同曦
-https://demo-1.qdpengsen.com/live/00593932.m3u8?hwSecret=be9d6793b0a662cf2e70a84cb8010d3c74684abb8b09230439dabbe81c0d9cc6&hwTime=6b3878cd
+https://demo-1.qdpengsen.com/live/00593932.m3u8?hwSecret=e429a6a406898be2f4ae39070e3839ded9655946f86b74d02745cd36651ac344&hwTime=6b38a7ad
 #EXTINF:-1 group-title="体育直播",预告 19:35 CBA 浙江vs深圳
-https://demo-1.qdpengsen.com/live/00593933.m3u8?hwSecret=9dd7c56ef4631ad4cfb26214960ff2292761a33d6d0afb53e1a417201b32ac6d&hwTime=6b3878cc
+https://demo-1.qdpengsen.com/live/00593933.m3u8?hwSecret=5baac9c15ec75f11c3c5474dcf7e56cea88cb89a0905a35bc733e5f70d1cf51b&hwTime=6b38a7ab
 #EXTINF:-1 group-title="体育直播",预告 19:35 CBA 浙江vs深圳
-https://demo-1.qdpengsen.com/live/00593933.m3u8?hwSecret=97bc57b8891292af71c2bcb17a8fa81bfa5a0fc3bdb17e02c96cdf580efd5169&hwTime=6b3878cd
+https://demo-1.qdpengsen.com/live/00593933.m3u8?hwSecret=a6488d4037e99d38e6925fe3bd58ec7524eaffbd77d0633513fdc34d8a467636&hwTime=6b38a7ac
 #EXTINF:-1 group-title="体育直播",预告 20:00 WCBA 新疆天山女篮vs山东赤水河酒女篮
-https://demo-1.qdpengsen.com/live/00600472.m3u8?hwSecret=6ce5e0b913250b7cdd2d1f8b56f700bd0d039e0d1de292707d77111f4b6fd078&hwTime=6b3878cc
+https://demo-1.qdpengsen.com/live/00600472.m3u8?hwSecret=65fbda45fac9865de9d9510d47def6cd1eaa55a628b2303b291a664953404441&hwTime=6b38a7ab
 #EXTINF:-1 group-title="体育直播",预告 20:00 WCBA 新疆天山女篮vs山东赤水河酒女篮
-https://demo-1.qdpengsen.com/live/00600472.m3u8?hwSecret=816e717035afdc2240bada9fc3675c0fd807fb85b0cef4647fe8a8ac28388691&hwTime=6b3878cd
+https://demo-1.qdpengsen.com/live/00600472.m3u8?hwSecret=16badc29d6131fd78ce86711d4faed40af712c95bc29ac1f898ee9470b51af35&hwTime=6b38a7ac
 #EXTINF:-1 group-title="体育直播",预告 20:30 土篮超 费内巴切vs加拉塔萨雷
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/33019120.m3u8?token=007eJxTYKi+uot1U9/8iV0FE/xWnvidv1Y358PtuyX1yjZ/u3/pzDunwJBsnJRobmJibmZham5iaGxmYW5plmRumWacbGFgmZpkMLnEIrshkJHB5y0nKyMDIwMLEIP4TGCSGUyygEkOBmNjA0NLQyMDTgYLC0NTEzNTAzMAREslgg==&userUid=881546506&lts=1798861971560&ttl=86400
-#EXTINF:-1 group-title="体育直播",预告 20:30 苏超 邓迪FCvs邓迪联
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44668741.m3u8?token=007eJxTYJCuOqbYPykvMnHPcu4EBZ0a43N9iqbF1r9u/tCqc1//SluBIdk4KdHcxMTczMLU3MTQ2MzC3NIsydwyzTjZwsAyNclgcolFdkMgI8NB12QtRgZGBhYgBvGZwCQzmGQBkxwMJiZmQP0mhpwMFhaGpiZmpgYmAHe3IcE=&userUid=881546504&lts=1798861971558&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/33019120.m3u8?token=007eJxTYHAWsOeQrbwwz/oAH8+pXWevxf569fnfBTOVwqNKbY+nP41QYEg2Tko0NzExN7MwNTcxNDazMLc0SzK3TDNOtjCwTE0yODzPIrshkJEhWvJxNiMDIwMLEIP4TGCSGUyygEkOBmNjA0NLQyMDTgYLC0NTEwsTYyMAjxMklg==&userUid=881548432&lts=1798872771926&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 20:30 英超 布莱顿vs曼联
-https://demo-1.qdpengsen.com/live/00584099.m3u8?hwSecret=364fb06a46c1d6f8fea09406c0fa83f7f92cfaadb543ec91e7ce6eae0d6b65eb&hwTime=6b3878ce
+https://demo-1.qdpengsen.com/live/00584099.m3u8?hwSecret=488a2d1be251475e1c25fb00495ccbca84de76ff8173f7c0728c4d1a9c46fd06&hwTime=6b38a7ae
 #EXTINF:-1 group-title="体育直播",预告 20:30 英超 布莱顿vs曼联
-https://demo-1.qdpengsen.com/live/00584099.m3u8?hwSecret=a421ea1dfb925dbe72c011761239eff0002d86dfcd63529a3b4c3164410ab883&hwTime=6b3878cf
+https://demo-1.qdpengsen.com/live/00584099.m3u8?hwSecret=b906462f406bb5f037425a1ea2e417ae2dcfbef198ce535c0ddce5d0809ec669&hwTime=6b38a7af
 #EXTINF:-1 group-title="体育直播",预告 21:00 西甲 巴列卡诺vs马竞
-https://demo-1.qdpengsen.com/live/00586083.m3u8?hwSecret=a9db51c8ff04f5269e3a96b22e1d18d4b17f9ae92e0766960f20df553c65ab2c&hwTime=6b3878cd
+https://demo-1.qdpengsen.com/live/00586083.m3u8?hwSecret=5e551f0e9186048129c985de50ab4cb9e4954c9c14021c0fee8d4b4f7ac141d4&hwTime=6b38a7ab
+#EXTINF:-1 group-title="体育直播",预告 21:00 西甲 巴列卡诺vs马竞
+https://demo-1.qdpengsen.com/live/00586083.m3u8?hwSecret=cab78d872013b32350ba481620acfeb3a7900dd34bb249f5219229168ecf5e9b&hwTime=6b38a7ae
 #EXTINF:-1 group-title="体育直播",预告 21:00 西乙 埃瓦尔vs皇家社会B队
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/32593046.m3u8?token=007eJxTYLgVreRpdHjl7X81GeeTb9VOUpneHnjgi96Of+2Osv+62qUVGJKNkxLNTUzMzSxMzU0Mjc0szC3Nkswt04yTLQwsU5MMJpVYZDcEMjIYJ++RY2RgZGABYhCfCUwyg0kWMMnBYGxkamlsYGLGyWBqaW5uZmBsYgQAyKUkew==&userUid=597760342&lts=1798861970730&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/32593046.m3u8?token=007eJxTYNg2787fihOLu+13KrF3/7XtYntWc1ohe/XHgln9J7a9P8utwJBsnJRobmJibmZham5iaGxmYW5plmRumWacbGFgmZpkcGieRXZDICOD6csTJxgZGBlYgBjEZwKTzGCSBUxyMBgbmVoaG5iYcTJYWBiamliYGFoAAIt7Jwo=&userUid=881548418&lts=1798872770686&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 21:00 马来超 雪州vs吉兰丹红战士
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44653434.m3u8?token=007eJxTYOAsVIvReC38xOnPzg8NT133zhDfl911ovG5afz/c/y32uYoMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZTCmxyG4IZGTYudpCg5GBkYEFiEF8JjDJDCZZwCQHg4mJmamxibEJJ4OFhaEpkGNoDADE3CTS&userUid=881546513&lts=1798861972382&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/44653434.m3u8?token=007eJxTYGismKKl52XswLLuDmsae4nT3MZnCg4etSr/S8RMEpb99lRgSDZOSjQ3MTE3szA1NzE0NrMwtzRLMrdMM062MLBMTTI4Ms8iuyGQkeGt0e+ZjAyMDCxADOIzgUlmMMkCJjkYTEzMTI1NjE04GUwtzc3NjAwtTAEDGSF+&userUid=597762185&lts=1798872772740&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 21:30 土篮甲 卡赫拉曼马拉什vs格兹特佩
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/43779629.m3u8?token=007eJxTYJh66W6tVE6byvf7So9UvCrmrdg4bfvFk/em3V5Z23yyznquAkOycVKiuYmJuZmFqbmJobGZhbmlWZK5ZZpxsoWBZWqSwaQSi+yGQEYGu9k88YwMjAwsQAziM4FJZjDJAiY5GEyMzYG6jSw5GUwtzc3NDIyNLQFNryW6&userUid=597760339&lts=1798861970317&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/43779629.m3u8?token=007eJxTYJjF89Zrg8o84a9lb/UWcPlr3n1YXnJQjuFJ6vUdjZkaq5coMCQbJyWam5iYm1mYmpsYGptZmFuaJZlbphknWxhYpiYZHJpnkd0QyMhgVPvFnpGBkYEFiEF8JjDJDCZZwCQHg4mxOVC3kSUng4WFoamJhYmhJQBBMCPW&userUid=881548419&lts=1798872770686&ttl=86400
 #EXTINF:-1 group-title="体育直播",预告 22:00 意甲 都灵vs威尼斯
-https://demo-1.qdpengsen.com/live/00584733.m3u8?hwSecret=2c18910df0d4f0128d8d30be755e426337e7254e21581bd621697ab9815256fe&hwTime=6b3878cf
+https://demo-1.qdpengsen.com/live/00584733.m3u8?hwSecret=231643709fdf463c6ed59bcbe22402eeb8cff888e6391f8a004678691660bce7&hwTime=6b38a7ae
 #EXTINF:-1 group-title="体育直播",预告 22:00 意甲 都灵vs威尼斯
-https://demo-1.qdpengsen.com/live/00584733.m3u8?hwSecret=d4c332ae28a2a76d216c08dc28349d8a2c8a35d0a04a7248d564287678d03c58&hwTime=6b3878d0
+https://demo-1.qdpengsen.com/live/00584733.m3u8?hwSecret=faf8e7b45bdee119f046995f96bdf2ae494f0e93e5182a60001f0fd4be683f51&hwTime=6b38a7af
 #EXTINF:-1 group-title="体育直播",预告 22:00 意甲 佛罗伦萨vs拉齐奥
-https://demo-1.qdpengsen.com/live/00584738.m3u8?hwSecret=658d3e953009b990e8fcbbb6db4fee01ccff817faa08484d9cd3e024e90eebd5&hwTime=6b3878d0
-#EXTINF:-1 group-title="体育直播",预告 22:00 意甲 佛罗伦萨vs拉齐奥
-https://demo-1.qdpengsen.com/live/00584738.m3u8?hwSecret=7f4b8c7fd643238549c82f87b83fcbc46644605328bfa6e03f8e644797770541&hwTime=6b3878d1
+https://demo-1.qdpengsen.com/live/00584738.m3u8?hwSecret=1f8b71a47dce5921f98c79790a313c6204238a91662f91735e2bdc8d0bb64e8e&hwTime=6b38a7b7
 #EXTINF:-1 group-title="体育直播",预告 23:00 英超 阿森纳vs伊普斯维奇
-https://demo-1.qdpengsen.com/live/00584101.m3u8?hwSecret=01762b5b001a6cae5bc81d5af7dd1dcb94ee8e5e45ebbaa5b33c779dec944616&hwTime=6b3878d0
+https://demo-1.qdpengsen.com/live/00584101.m3u8?hwSecret=cb7eaf67c6fa0e5f3dffcf6a9502a0eafd9a61a70a347c35c9b1e8a808db8788&hwTime=6b38a7af
 #EXTINF:-1 group-title="体育直播",预告 23:00 英超 阿森纳vs伊普斯维奇
-https://demo-1.qdpengsen.com/live/00584101.m3u8?hwSecret=45b23b91bb961912aad76c320fc5ad117471a10787fc1a2bcf0bbc5b9b578ec4&hwTime=6b3878d1
+https://demo-1.qdpengsen.com/live/00584101.m3u8?hwSecret=0c640f3ed6da13afe0504352180b852a20dce1210a69c04ea34a843164d71ab7&hwTime=6b38a7b0
 #EXTINF:-1 group-title="体育直播",预告 23:00 英超 布伦特福德vs水晶宫
-https://demo-1.qdpengsen.com/live/00584100.m3u8?hwSecret=cd56dad70c6d4b6124d48736f8c7287dd58a3ac7e1205e4f0d70c80c042d31cf&hwTime=6b3878d0
-#EXTINF:-1 group-title="体育直播",预告 23:00 英超 布伦特福德vs水晶宫
-https://demo-1.qdpengsen.com/live/00584100.m3u8?hwSecret=473859cf4edc44cd460690e3934fe3799e9cf807aa126afda11413d39ca40be8&hwTime=6b3878d1
+https://demo-1.qdpengsen.com/live/00584100.m3u8?hwSecret=28beba9407250e825b027d062166e5c3fbcefe422a899a41b15bb8ec1f9a8e1f&hwTime=6b38a7b1
 #EXTINF:-1 group-title="体育直播",预告 23:00 英超 利物浦vs考文垂
-https://demo-1.qdpengsen.com/live/00584096.m3u8?hwSecret=515b32a615342e50edb45158f9774afd7f43fe8e568824c942862a51e585f11e&hwTime=6b3878d0
+https://demo-1.qdpengsen.com/live/00584096.m3u8?hwSecret=66831ab99a49c6d8b9f626b2922384a9caa2ca195f8aef6946ccf9d9834a0cee&hwTime=6b38a7b1
 #EXTINF:-1 group-title="体育直播",预告 23:00 英超 利物浦vs考文垂
-https://demo-1.qdpengsen.com/live/00584096.m3u8?hwSecret=b2d0e25bcbb8a5ee1cf603242ecd3348c3929fd55865f96601d2c51d6e3e2c6a&hwTime=6b3878d1
+https://demo-1.qdpengsen.com/live/00584096.m3u8?hwSecret=57c24dc68d59e8520c904f86e28a07e40324508f6d9d0d5a09f9ad8240440323&hwTime=6b38a7b2
 #EXTINF:-1 group-title="体育直播",预告 23:00 英超 诺丁汉森林vs富勒姆
-https://demo-1.qdpengsen.com/live/00584094.m3u8?hwSecret=54fbb9070dd597d7c827722163912ce5123cedfec1923dd26a8e77a0605828ba&hwTime=6b3878d0
+https://demo-1.qdpengsen.com/live/00584094.m3u8?hwSecret=fe802b9ec7b82ef3cdea58c80491f4cd9e6f553b15881ffc2cf89a1a3ea65ccd&hwTime=6b38a7b2
 #EXTINF:-1 group-title="体育直播",预告 23:00 英超 诺丁汉森林vs富勒姆
-https://demo-1.qdpengsen.com/live/00584094.m3u8?hwSecret=6c0868f3d3640039f55936b2eef3857e4f80a5fc6c499a3266b97c5154b9f760&hwTime=6b3878d2
+https://demo-1.qdpengsen.com/live/00584094.m3u8?hwSecret=cde19d3ea750b4784dfa97659c9f3e188a63b7a0afce1cd7b78fbb4af17b9140&hwTime=6b38a7b4
 #EXTINF:-1 group-title="体育直播",预告 23:00 英超 桑德兰vs赫尔城
-https://demo-1.qdpengsen.com/live/00584093.m3u8?hwSecret=c379f6876ae27137b58414bdf7b534d8479fe32e9156fe33abac891e6395dd4f&hwTime=6b3878d0
+https://demo-1.qdpengsen.com/live/00584093.m3u8?hwSecret=c25122e06321fec1dfe8ef2c0d97727f85a460f88318589b003548ec0dd6e9f3&hwTime=6b38a7b2
 #EXTINF:-1 group-title="体育直播",预告 23:00 英超 桑德兰vs赫尔城
-https://demo-1.qdpengsen.com/live/00584093.m3u8?hwSecret=509013df5fe845346353e11c05b5ffd2a6214726c27439326a95294815fd9c39&hwTime=6b3878d1
+https://demo-1.qdpengsen.com/live/00584093.m3u8?hwSecret=348cac248e6772c19a5435d89132727e448ed7d7d11c6eae14a8667f26f9b587&hwTime=6b38a7b3
 #EXTINF:-1 group-title="体育直播",预告 23:15 西甲 莱万特vs瓦伦西亚
-https://demo-1.qdpengsen.com/live/00586084.m3u8?hwSecret=cc6bef27b9cd6eb9cfe2f62626618d442620ace3fada64968bb26611b5d16b5f&hwTime=6b3878d0
+https://demo-1.qdpengsen.com/live/00586084.m3u8?hwSecret=5e7552cbf4bacbd05151790a98fbc548c77aac2bf4419f2a1026d8e0eb52a686&hwTime=6b38a7b4
 #EXTINF:-1 group-title="体育直播",预告 23:15 西甲 莱万特vs瓦伦西亚
-https://demo-1.qdpengsen.com/live/00586084.m3u8?hwSecret=89e3781b0e80dbc467c2f06e5319c27825dbcf65902d351abb0332918854d3ef&hwTime=6b3878d1
+https://demo-1.qdpengsen.com/live/00586084.m3u8?hwSecret=0fa7ba41b41a7d555f23c223ada39e014158896f65f4d0a4dc34a65668bcabac&hwTime=6b38a7b6
 #EXTINF:-1 group-title="体育直播",预告 23:15 西乙 赫罗纳vs萨瓦德尔
-https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/32593046.m3u8?token=007eJxTYLgVreRpdHjl7X81GeeTb9VOUpneHnjgi96Of+2Osv+62qUVGJKNkxLNTUzMzSxMzU0Mjc0szC3Nkswt04yTLQwsU5MMJpVYZDcEMjIYJ++RY2RgZGABYhCfCUwyg0kWMMnBYGxkamlsYGLGyWBqaW5uZmBsYgQAyKUkew==&userUid=597760342&lts=1798861970730&ttl=86400
+https://hdl3.hwshb.com/c3ba7447685741368796b79f3c809eb0/32593046.m3u8?token=007eJxTYNg2787fihOLu+13KrF3/7XtYntWc1ohe/XHgln9J7a9P8utwJBsnJRobmJibmZham5iaGxmYW5plmRumWacbGFgmZpkcGieRXZDICOD6csTJxgZGBlYgBjEZwKTzGCSBUxyMBgbmVoaG5iYcTJYWBiamliYGFoAAIt7Jwo=&userUid=881548418&lts=1798872770686&ttl=86400
