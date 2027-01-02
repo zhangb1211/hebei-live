@@ -401,18 +401,34 @@ def build_output(do_probe=False):
         st = status_by_id.get(eid)
         # status: 0=未开始, 26=完, 3/7/..=进行中（各节/中场等）
         return st not in (None, 0, 26, 27, 28, 29, 30, 31)
+    def is_upcoming(m):
+        """未开始的比赛：状态为 0（未开始）或还没开赛且不在 finished。"""
+        eid = event_id_of(m)
+        if eid is None or eid in finished:
+            return False
+        st = status_by_id.get(eid)
+        if st is None:
+            # 状态接口没有这场：用开赛时间粗略判断
+            ts = m.get("start") or ""
+            try:
+                dt = datetime.datetime.strptime(ts, "%Y-%m-%d %H:%M:%S")
+                return dt > datetime.datetime.now()
+            except Exception:
+                return False
+        return st == 0
     uniq, seen = [], set()
     for m in matches:
         if not m["channels"]:
             continue
-        if not is_live(m):
+        kind = "live" if is_live(m) else ("upcoming" if is_upcoming(m) else None)
+        if not kind:
             continue
         gid = m["channels"][0]["gid"]
         title = f'{m["league"]} {m["home"]}vs{m["away"]}'.strip()
         if title in seen:
             continue
         seen.add(title)
-        uniq.append({"gid": gid, "title": title, "time": m["time"], "lid": m.get("lid", "")})
+        uniq.append({"gid": gid, "title": title, "time": m["time"], "lid": m.get("lid", ""), "kind": kind})
     t0 = time.time()
     results = []
     with cf.ThreadPoolExecutor(max_workers=WORKERS) as ex:
@@ -423,7 +439,8 @@ def build_output(do_probe=False):
         allu = [u for _, _, g in results for _, u in g]
         alive = probe(allu)
     lines, count = [], 0
-    for title, tm, got in results:
+    live_n = up_n = 0
+    for (title, tm, got), meta in zip(results, uniq):
         got.sort(key=lambda x: NAME_ORDER.get(x[0], 99))
         if alive is not None:
             got = [(n, u) for n, u in got if u in alive]
@@ -431,6 +448,11 @@ def build_output(do_probe=False):
             continue
         # 同一场比赛只保留一个频道名（MyTV 同名不同线路会合并为同一频道，左右键切源）
         prefix = f"{title} {tm}".strip()
+        if meta.get("kind") == "upcoming":
+            prefix = "预告 " + prefix
+            up_n += 1
+        else:
+            live_n += 1
         for i, (name, u) in enumerate(got):
             lines.append(f'#EXTINF:-1 group-title="{GROUP}",{prefix}')
             lines.append(u)
@@ -440,7 +462,7 @@ def build_output(do_probe=False):
     head = f"#EXTM3U x-tvg-url=\"\" name=\"{GROUP}\" updated=\"{time.strftime('%Y-%m-%d %H:%M')}\"\n"
     out = head + "\n".join(lines) + "\n"
     ok_matches = sum(1 for _, _, g in results if g)
-    msg = f"{ok_matches}/{len(uniq)} matches, {count} lines, {round(time.time()-t0,1)}s"
+    msg = f"{ok_matches}/{len(uniq)} matches ({live_n} live, {up_n} upcoming), {count} lines, {round(time.time()-t0,1)}s"
     if live is None:
         msg += " (status unavailable)"
     if alive is not None:
