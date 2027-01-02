@@ -103,11 +103,17 @@ def parse_index(js_text):
         block = p.split("document.write('</ul>')")[0] + "document.write('</ul>')"
         lits = re.findall(r"document\.write\('(.*?)'\);", block, re.S)
         html = '<ul class="item play' + "".join(lits)
+        # 属性在 document.write 的第一个字符串里（split 后紧跟 text 的部分）
+        head_attr = p.split("')")[0]
+        html_attr = head_attr
         m = {}
-        lm = re.search(r'data-lid="([^"]+)"', html); m["lid"] = lm.group(1) if lm else ""
+        lm = re.search(r'data-lid="([^"]+)"', html_attr); m["lid"] = lm.group(1) if lm else ""
+        sm = re.search(r'data-start="([^"]+)"', html_attr); m["start"] = sm.group(1) if sm else ""
         ev = re.search(r'<li class="lab_events"[^>]*><span class="name">([^<]*)</span>', html)
         m["league"] = ev.group(1).strip() if ev else ""
         tm = re.search(r'<li class="lab_time">([^<]*)</li>', html); m["time"] = tm.group(1).strip() if tm else ""
+        st = re.search(r'<div class="sub_status">.*?</div>', html)
+        m["status"] = st.group(0) if st else ""
         hm = re.search(r'<li class="lab_team_home"><strong class="name">([^<]*)</strong>', html)
         m["home"] = hm.group(1).strip() if hm else ""
         aw = re.search(r'<li class="lab_team_away"><strong class="name">([^<]*)</strong>', html)
@@ -183,23 +189,34 @@ def resolve_one(match):
         out.append(("直播③", "line3", q3["play"]))
     elif m3:
         out.append(("直播③", "line3", m3["play"]))
-    elif q1:
-        out.append(("直播③", "line1", q1["play"]))
-    elif m1:
-        out.append(("直播③", "line1", m1["play"]))
     if q1:
         out.append(("直播①", "line1", q1["play"]))
     elif m1:
         out.append(("直播①", "line1", m1["play"]))
-    # 无 Q/M 的比赛（pao 等入口在服务端不可解析）：退回主播解说（sm）入口，最多 2 路
+    # 无 Q/M 的比赛：若「高清直播」（pao）能解出流则优先；否则退回主播解说（sm）
     if not (q1 or m1):
-        for e in [e for e in e1 if e["play"].startswith("/play/sm.html")][:2]:
-            out.append(("主播解说", "line1", e["play"]))
-    res = []
+        hd = []
+        for e in e1:
+            lab = e["label"].replace(" ", "")
+            if "高清" in lab and "中文高清" not in lab and e["play"].startswith("/play/"):
+                try:
+                    u = _resolve_play("line1", e["play"])
+                    if u:
+                        hd.append((u, e))
+                except Exception:
+                    pass
+        if hd:
+            for u, e in hd[:2]:
+                out.append(("高清直播", "line1", e["play"]))
+        else:
+            for e in [e for e in e1 if e["play"].startswith("/play/sm.html")][:2]:
+                out.append(("主播解说", "line1", e["play"]))
+    res, seen = [], set()
     for name, line, play in out:
         try:
             u = _resolve_play(line, play)
-            if u:
+            if u and u not in seen:
+                seen.add(u)
                 res.append((name, u))
         except Exception:
             pass
@@ -229,9 +246,24 @@ def build_output(do_probe=False):
     except Exception as e:
         return None, f"index fetch failed: {e}"
     matches = parse_index(js)
+    import datetime
+    now = datetime.datetime.now()
+    def is_live(m):
+        """只保留正在直播的比赛：以开赛时间为准（开赛后 3 小时内算正在直播）"""
+        ts = m.get("start") or ""
+        if not ts:
+            return False
+        try:
+            dt = datetime.datetime.strptime(ts, "%Y-%m-%d %H:%M:%S")
+        except Exception:
+            return False
+        delta = (now - dt).total_seconds()
+        return 0 <= delta <= 3 * 3600
     uniq, seen = [], set()
     for m in matches:
         if not m["channels"]:
+            continue
+        if not is_live(m):
             continue
         gid = m["channels"][0]["gid"]
         title = f'{m["league"]} {m["home"]}vs{m["away"]}'.strip()
@@ -255,9 +287,10 @@ def build_output(do_probe=False):
             got = [(n, u) for n, u in got if u in alive]
         if not got:
             continue
+        # 同一场比赛只保留一个频道名（MyTV 同名不同线路会合并为同一频道，左右键切源）
         prefix = f"{title} {tm}".strip()
-        for name, u in got:
-            lines.append(f'#EXTINF:-1 group-title="{GROUP}",{prefix} {name}')
+        for i, (name, u) in enumerate(got):
+            lines.append(f'#EXTINF:-1 group-title="{GROUP}",{prefix}')
             lines.append(u)
             count += 1
     if not lines:
