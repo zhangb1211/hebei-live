@@ -206,7 +206,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
 #EXTINF:-1 group-title="地方卫视",西藏卫视
 https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 #EXTINF:-1 group-title="地方卫视",西藏卫视
-http://107.150.60.122/live/xzws.m3u8
+http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方卫视",陕西卫视
 http://192.151.150.154/live/snwshd.m3u8
 #EXTINF:-1 group-title="地方卫视",陕西卫视
@@ -264,19 +264,19 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
 #EXTINF:-1 group-title="地方卫视",东南卫视
 http://107.150.60.122/live/dnwshd.m3u8
 #EXTINF:-1 group-title="河北频道",河北卫视
-https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893477337&k=31745c7066605c00fa60d1750b3255bf
+https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893479551&k=2bcd512be0dd45c2a5786cc2ebbeb999
 #EXTINF:-1 group-title="河北频道",河北经济生活
-https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1893477337&k=013ecb2a827288e6be318c15b2bdcbe9
+https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1893479551&k=a2a2feef967514085001d3707f9e2a75
 #EXTINF:-1 group-title="河北频道",河北都市
-https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1893477337&k=e5c17b06312e59b18af65f2874da985c
+https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1893479551&k=aa65799c7bba0582efc09eabe35d6688
 #EXTINF:-1 group-title="河北频道",河北文旅体育
-https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1893477337&k=7d2a052301d92bba962c60d586aef808
+https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1893479551&k=e84f333baa1ace2f1de4cc5f63bb42e6
 #EXTINF:-1 group-title="河北频道",河北少儿科教
-https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893477337&k=cefbdc865d8ee1e00043386ca2081582
+https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893479551&k=8ceb4548143b5216c1738a83eaa1f485
 #EXTINF:-1 group-title="河北频道",河北三农（原农民频道）
-https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893477337&k=08aa73b0989a86a6429e8e08ef8f7bb8
+https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893479551&k=f7fbb88dfa8aa79c36c3debd8915cd8e
 #EXTINF:-1 group-title="河北频道",河北三佳购物
-https://tv.pull.hebtv.com/zhibo/sanjiagouwu.m3u8?t=1893477337&k=e097ac3f8c48cee3277283154f60383d
+https://tv.pull.hebtv.com/zhibo/sanjiagouwu.m3u8?t=1893479551&k=3e33fa4e1280939408ff30456c5c82e2
 #EXTINF:-1 group-title="河北地方台",邢台综合
 http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="河北地方台",邢台生活
