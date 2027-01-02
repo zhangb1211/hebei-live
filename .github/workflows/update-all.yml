@@ -1,0 +1,32 @@
+name: Update All-in-One Playlist
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build sports.m3u
+        run: python3 scripts/build_sports.py
+
+      - name: Ensure cctv.m3u
+        run: |
+          if [ ! -f cctv.m3u ]; then python3 scripts/fetch_cctv.py; fi
+
+      - name: Merge all.m3u
+        run: python3 scripts/build_all.py
+
+      - name: Commit all.m3u (and sports.m3u if changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add all.m3u
+          git diff --cached --quiet || (git commit -m "Update all.m3u $(date -u +%Y-%m-%dT%H:%MZ)" && git push)
