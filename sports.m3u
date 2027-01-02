@@ -1,31 +1,13 @@
-#EXTM3U x-tvg-url="" name="体育直播" updated="2027-01-02 10:39"
-#EXTINF:-1 group-title="体育直播",NBA 活塞vs魔术 01-02 08:30
-https://demo-1.qdpengsen.com/live/10022600487.m3u8?hwSecret=815a3755fdff961fc7c5753ff3646d928d90b0d388ffb2d6ef0b3005c5704d90&hwTime=6b38634d
-#EXTINF:-1 group-title="体育直播",NBA 活塞vs魔术 01-02 08:30
-https://demo-1.qdpengsen.com/live/00588660.m3u8?hwSecret=7bbb7ea901cae4717055a62e773bd17cd2a7353e241bdd190b7a97666c311207&hwTime=6b386342
-#EXTINF:-1 group-title="体育直播",NBA 活塞vs魔术 01-02 08:30
-https://demo-1.qdpengsen.com/live/10022600487.m3u8?hwSecret=013937e109d26071ca9db5f9b3ff5102b54224c3d432468739d5e5321587c139&hwTime=6b38635a
-#EXTINF:-1 group-title="体育直播",NBA 猛龙vs快船 01-02 08:30
-https://demo-1.qdpengsen.com/live/10022600488.m3u8?hwSecret=b73a11a4eb78417cbd641782cdc7bd900b1edebedbd7a86f614a123c580cc08b&hwTime=6b386345
-#EXTINF:-1 group-title="体育直播",NBA 猛龙vs快船 01-02 08:30
-https://demo-1.qdpengsen.com/live/00588659.m3u8?hwSecret=b90725ab29ad9756af1287ec9f5e97c8da7d66b521b6709af8d3ae77b9975f7c&hwTime=6b38635f
-#EXTINF:-1 group-title="体育直播",NBA 猛龙vs快船 01-02 08:30
-https://demo-1.qdpengsen.com/live/10022600488.m3u8?hwSecret=4908ea6932d36b7c75afc7c7de38819a390938dbabffb5352263c60122def9a4&hwTime=6b386359
-#EXTINF:-1 group-title="体育直播",NBA 雄鹿vs76人 01-02 09:00
-https://demo-1.qdpengsen.com/live/10022600489.m3u8?hwSecret=448ba168514633969306b44957a240f4430fb571fea5a31cb7923f5b4a71fee4&hwTime=6b386356
-#EXTINF:-1 group-title="体育直播",NBA 雄鹿vs76人 01-02 09:00
-https://demo-1.qdpengsen.com/live/00588661.m3u8?hwSecret=9b54c1b5459b20b169ba9380b1e98bb50f7c43acf3742ec58438872e54016f8e&hwTime=6b386346
-#EXTINF:-1 group-title="体育直播",NBA 雄鹿vs76人 01-02 09:00
-https://demo-1.qdpengsen.com/live/10022600489.m3u8?hwSecret=3e5f00c32468795fdc07722b3af4550802bfc0ad016c7c732c4fa93638f534a8&hwTime=6b386358
+#EXTM3U x-tvg-url="" name="体育直播" updated="2027-01-02 11:37"
 #EXTINF:-1 group-title="体育直播",NBA 火箭vs独行侠 01-02 09:30
-https://demo-1.qdpengsen.com/live/10022600490.m3u8?hwSecret=6369e88860942bf5c379a975d82690aee52b0a42bea2960b680e2719538ea5c9&hwTime=6b38635d
+https://demo-1.qdpengsen.com/live/10022600490.m3u8?hwSecret=eef1cea0b57f68667deb6a5a8d72ea80303630d14c1213a6de39fceae1944310&hwTime=6b3870d8
 #EXTINF:-1 group-title="体育直播",NBA 火箭vs独行侠 01-02 09:30
-https://demo-1.qdpengsen.com/live/00588662.m3u8?hwSecret=fb083f4f38036187e5a087cb7b55bf3d02493e74ad5b42812d4e9d5dbf150815&hwTime=6b38635b
+https://demo-1.qdpengsen.com/live/00588662.m3u8?hwSecret=a3fced2a43dc211988dc0b002d9bd21709e966cf8f4d7637761ba6774609e862&hwTime=6b3870d6
 #EXTINF:-1 group-title="体育直播",NBA 火箭vs独行侠 01-02 09:30
-https://demo-1.qdpengsen.com/live/10022600490.m3u8?hwSecret=765a841e22d85e0231e4b299573deb2b7ec8f8cc5c5159ea6ffb47ffd2ece9fd&hwTime=6b38634d
+https://demo-1.qdpengsen.com/live/10022600490.m3u8?hwSecret=d7b383a2a309476a8548ba13945e02b1a625928452244be76bccb3f114da5af7&hwTime=6b3870d3
 #EXTINF:-1 group-title="体育直播",NBA 爵士vs凯尔特人 01-02 10:30
-https://demo-1.qdpengsen.com/live/10022600491.m3u8?hwSecret=900a8ca72db01d109ed00888689da09ecc74d85c6d2cb79353231ad4d06e9d04&hwTime=6b38634a
+https://demo-1.qdpengsen.com/live/10022600491.m3u8?hwSecret=12a4e23944e00c63295a9a88ca97d31effd48116b77f9e63706c21f188c09d3c&hwTime=6b3870be
 #EXTINF:-1 group-title="体育直播",NBA 爵士vs凯尔特人 01-02 10:30
-https://demo-1.qdpengsen.com/live/00588663.m3u8?hwSecret=d8da7ca1a7f893d687f25efa802ae17c8a1b958a6ba6972c04bcc7cbdd0b2458&hwTime=6b386359
+https://demo-1.qdpengsen.com/live/00588663.m3u8?hwSecret=5fd8de2d42b25453ba647f196463b740d40625fdac45db5836d20ba690271332&hwTime=6b3870c7
 #EXTINF:-1 group-title="体育直播",NBA 爵士vs凯尔特人 01-02 10:30
-https://demo-1.qdpengsen.com/live/10022600491.m3u8?hwSecret=e4bce05b584e3217570c0728c40e33c644b108f5d831bcab11ea918a072ee9d1&hwTime=6b386344
+https://demo-1.qdpengsen.com/live/10022600491.m3u8?hwSecret=245fcca357727af269a15dc772a456605a630015c5a1c37ce0b44bea5b9134ae&hwTime=6b3870c7
